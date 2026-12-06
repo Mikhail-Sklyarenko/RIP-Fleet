@@ -1,11 +1,1373 @@
 {
-  "app_version": null,
-  "files": [],
+  "app_version": "0.2.0-wingman-fleet",
+  "archive_sha256": "d1a95f2162d6f89f7e3d7c62397a4cf8ead38a922c31cd9e8552293a001cce61",
+  "files": [
+    {
+      "bytes": 24039,
+      "path": "PC03_STOP_PATCH.py",
+      "sha256": "77ecddd14d3dda7bab52472ec4f32322829b1ccd7a87f373c65d6a0ead011064"
+    },
+    {
+      "bytes": 5528,
+      "path": "agent-releases-v2/index.json",
+      "sha256": "1751aca9c073b4a0d729ca5135d624abead352d31aa4562c790627994c6c5f40"
+    },
+    {
+      "bytes": 10363,
+      "path": "agent-releases-v2/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 10363,
+      "path": "agent-releases-v2/stage1/pc01/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1161,
+      "path": "agent-releases-v2/stage1/pc01/manifest.json",
+      "sha256": "8cbdf5dc15dbbe9b18c2cce84b66a06bf64a4980e1d0bdce7456a48f9a5e2617"
+    },
+    {
+      "bytes": 61853,
+      "path": "agent-releases-v2/stage1/pc01/payload/coordinator.py",
+      "sha256": "4452bd0c3a5560b340813f23607b0c83fd26abc6a29a014549efc0f4e4ccc10e"
+    },
+    {
+      "bytes": 60967,
+      "path": "agent-releases-v2/stage1/pc01/payload/live.py",
+      "sha256": "2524bb6e00d85184ada4e22f3570ef20b4a4db2bde64d0543d2d72f7fdba1936"
+    },
+    {
+      "bytes": 23617,
+      "path": "agent-releases-v2/stage1/pc01/payload/models.py",
+      "sha256": "7d60d21d9fe6255e291022348befdef7dd89ffdd8719eacce8bd9e23b576e838"
+    },
+    {
+      "bytes": 10363,
+      "path": "agent-releases-v2/stage1/pc02/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1298,
+      "path": "agent-releases-v2/stage1/pc02/manifest.json",
+      "sha256": "2251d963e4fdc5eaae385b860ad313edbaeedd747cc30237e9bbc6d617f6849f"
+    },
+    {
+      "bytes": 53213,
+      "path": "agent-releases-v2/stage1/pc02/payload/live.py",
+      "sha256": "8659ac48c6889a3247bae4e9800e55fd77b91ada57d927e8d5d15fc80850d202"
+    },
+    {
+      "bytes": 21070,
+      "path": "agent-releases-v2/stage1/pc02/payload/models.py",
+      "sha256": "2b0b5a0d93e3f74482f82af7d1016823abafa0a26d25e4ec6f35a02c73651d02"
+    },
+    {
+      "bytes": 73586,
+      "path": "agent-releases-v2/stage1/pc02/payload/service.py",
+      "sha256": "627b60de7bb96027ccaa92ed7926ce5145914647b952f9ebd6beffb1efb0f1b6"
+    },
+    {
+      "bytes": 10363,
+      "path": "agent-releases-v2/stage1/pc03/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1293,
+      "path": "agent-releases-v2/stage1/pc03/manifest.json",
+      "sha256": "91da374299d65d0dcf8292770ce0daa987471ac3e214d7c7fd57f95717bc5281"
+    },
+    {
+      "bytes": 58806,
+      "path": "agent-releases-v2/stage1/pc03/payload/live.py",
+      "sha256": "c0126b8cc4e60508bdf0ee10c27a08a42a1db7a3e8a0ec7c5af94f35bb30b6bf"
+    },
+    {
+      "bytes": 23374,
+      "path": "agent-releases-v2/stage1/pc03/payload/models.py",
+      "sha256": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205"
+    },
+    {
+      "bytes": 72990,
+      "path": "agent-releases-v2/stage1/pc03/payload/service.py",
+      "sha256": "a8afd662062daad57da3616f6b088d1cf15d1a2b90111aaefeabc01be0fddb2c"
+    },
+    {
+      "bytes": 10363,
+      "path": "agent-releases-v2/stage1/pc04/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1128,
+      "path": "agent-releases-v2/stage1/pc04/manifest.json",
+      "sha256": "dce658852e149d94ed293f333926a3f47d943e9be7f1bf6bdb6b2cef7d725552"
+    },
+    {
+      "bytes": 54351,
+      "path": "agent-releases-v2/stage1/pc04/payload/live.py",
+      "sha256": "0017fef10fad552e0dba08975a87e66d3a21973269f4432abbe5ae86fea544b6"
+    },
+    {
+      "bytes": 23374,
+      "path": "agent-releases-v2/stage1/pc04/payload/models.py",
+      "sha256": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205"
+    },
+    {
+      "bytes": 73247,
+      "path": "agent-releases-v2/stage1/pc04/payload/service.py",
+      "sha256": "b4715cba927db3c9c3fe747ae16baa3c868fcb8db103afecb98d390bb6328492"
+    },
+    {
+      "bytes": 10363,
+      "path": "agent-releases-v2/stage2/pc02/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 961,
+      "path": "agent-releases-v2/stage2/pc02/manifest.json",
+      "sha256": "b454d448712a60c5d9aa2ab6c3d2c96fed427b85ae0c684c159a925ad4b21feb"
+    },
+    {
+      "bytes": 53364,
+      "path": "agent-releases-v2/stage2/pc02/payload/live.py",
+      "sha256": "a971d6d6631e8ea46c091551df25f5f199bafe45c066d69cbeb1cbd638fedc12"
+    },
+    {
+      "bytes": 74747,
+      "path": "agent-releases-v2/stage2/pc02/payload/service.py",
+      "sha256": "4ef35b2557bab10d3f40dd7e1ed901b589f39ac3a855981fa457e76913dedd78"
+    },
+    {
+      "bytes": 10363,
+      "path": "agent-releases-v2/stage2/pc03/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 956,
+      "path": "agent-releases-v2/stage2/pc03/manifest.json",
+      "sha256": "eade175fdca1607d6f508e59794f737dc5c440f6243907a448434dbe4ce048b0"
+    },
+    {
+      "bytes": 58957,
+      "path": "agent-releases-v2/stage2/pc03/payload/live.py",
+      "sha256": "9d1c66e6259c72318dce6c4f37805c4b3492160f14d14ff7a9d7d60f2d4d7a8c"
+    },
+    {
+      "bytes": 74151,
+      "path": "agent-releases-v2/stage2/pc03/payload/service.py",
+      "sha256": "ee3fe111c630337df58906d09f7ab4abc75490f280bf9ce6b469605548b7292e"
+    },
+    {
+      "bytes": 307,
+      "path": "config/__init__.py",
+      "sha256": "38af4ba9159242a6b11a02cdb6bec6ee939b6d88d7030f1a5942988748db4b51"
+    },
+    {
+      "bytes": 1618,
+      "path": "config/loader.py",
+      "sha256": "d8218b72c0e8ae7b8a1dbca6333ae33aabdfb0cf2d023bac4db8ed548de7b4de"
+    },
+    {
+      "bytes": 4763,
+      "path": "config/paths.py",
+      "sha256": "1c73e390710866e2e591e6ac6a3d839595ca78e289d88e03136a869fa6def9da"
+    },
+    {
+      "bytes": 11340,
+      "path": "config/schema.py",
+      "sha256": "e21ccd31d222ace17b3aa36aea95b3221414bbba85f97f6513b801da3be4d095"
+    },
+    {
+      "bytes": 540,
+      "path": "core/__init__.py",
+      "sha256": "7d8146dbbf920cb6df668567025c579f4aa20a0bbf3ee140f4222c454d567ed4"
+    },
+    {
+      "bytes": 2954,
+      "path": "core/conveyor.py",
+      "sha256": "d8faf87160001033192de2f28334471caf49c018c5f8e314f40fa5a8c3d219b2"
+    },
+    {
+      "bytes": 997,
+      "path": "core/conveyor_cli.py",
+      "sha256": "7b4d9cde0ce6a154c0d8c75fd8c74ca74357c7694ec8c1e2a90f23888849fc14"
+    },
+    {
+      "bytes": 1001,
+      "path": "core/event_log.py",
+      "sha256": "75bdd18779ac7821d8b3866ac8e7a8824f380dfa3c2747ba3d71125d55adb491"
+    },
+    {
+      "bytes": 1296,
+      "path": "core/events.py",
+      "sha256": "a9d340157dbab04b57878f4664019293c35ff3468de2e91e7aa26e5bd8708547"
+    },
+    {
+      "bytes": 511,
+      "path": "core/farm_runtime.py",
+      "sha256": "bd4b0f0785a7b3175a0d6fe7de3f592f7468f063e0ed405c7e6679ccd7d631b4"
+    },
+    {
+      "bytes": 1623,
+      "path": "core/fsm.py",
+      "sha256": "78f1138b8322c6ae3ce65de11c7b7b3e3ec0b2e2baa7a360ac46fc985d972096"
+    },
+    {
+      "bytes": 5515,
+      "path": "core/orchestrator.py",
+      "sha256": "cdde053caa72f452015f4d41753eb6fd8bc69d6705fe2530b9b6f9ea63fe8a21"
+    },
+    {
+      "bytes": 10048,
+      "path": "core/session_fsm.py",
+      "sha256": "181e2907e41f0f22dfe9a787a6465feecd511a7abba3ad000e1430e2b3594bd5"
+    },
+    {
+      "bytes": 215,
+      "path": "core/session_mode.py",
+      "sha256": "323c24943e626f6a706acfd4837bd7ce05f6090d302a42d9ae5993fa0e812430"
+    },
+    {
+      "bytes": 2834,
+      "path": "core/session_state.py",
+      "sha256": "11d17e17dabe9a3e99f80bc8f2de4766c090b5f41fe5467429ef60925d122f8f"
+    },
+    {
+      "bytes": 8896,
+      "path": "core/startup_checks.py",
+      "sha256": "436e59031f30048ca7a10f3378a51b926a517020cdab7150b06213c7daf78390"
+    },
+    {
+      "bytes": 320,
+      "path": "core/wingman_fleet/__init__.py",
+      "sha256": "00e92dc1ef6be9546f4f704e4783b86c05c5f64646021802c2c9137329b8b0a2"
+    },
+    {
+      "bytes": 6487,
+      "path": "core/wingman_fleet/account_api.py",
+      "sha256": "1ce259af7d3209e6ba476c47247474d62b02f54d170ba82798c92db3d37fda1c"
+    },
+    {
+      "bytes": 4760,
+      "path": "core/wingman_fleet/account_bind.py",
+      "sha256": "4b3affa9a30f77b41e189ab64f5fc456b59b95badd4f86f10da96bdd10fb3e17"
+    },
+    {
+      "bytes": 5833,
+      "path": "core/wingman_fleet/account_import.py",
+      "sha256": "f0aea59c02b8555caab4ea7f56d67024b3bf81014d042f4c4e2eb0edda878d01"
+    },
+    {
+      "bytes": 9277,
+      "path": "core/wingman_fleet/account_launch.py",
+      "sha256": "2c2f7190862a9461d90d26d2d3a55d29c99b8a2f73a3210880cde66c3700f08b"
+    },
+    {
+      "bytes": 2573,
+      "path": "core/wingman_fleet/accounts.py",
+      "sha256": "7ae9915e9347f19a7499b9749cd0343198662a5ab88a804bba835003b5c0c75d"
+    },
+    {
+      "bytes": 62559,
+      "path": "core/wingman_fleet/assignments.py",
+      "sha256": "db2f0ad40322ae744cab42cdbcfebb6dbc6eb682e553a98d6985bcec361a3d76"
+    },
+    {
+      "bytes": 1916,
+      "path": "core/wingman_fleet/budget.py",
+      "sha256": "cbb6eb702a32223037260d486da5c0e744f7697371effc2deb50a7ce4bd38221"
+    },
+    {
+      "bytes": 15412,
+      "path": "core/wingman_fleet/console_diag.py",
+      "sha256": "0b08124993294ab50e1e4d4428007dc8cda5349af6794050a4b7d94c764c490b"
+    },
+    {
+      "bytes": 33237,
+      "path": "core/wingman_fleet/coordinator.py",
+      "sha256": "21fcd5ec3b2c7104143169cfcbc52af416543f0c266e8d1e215438422c541173"
+    },
+    {
+      "bytes": 6383,
+      "path": "core/wingman_fleet/invite_accept.py",
+      "sha256": "1ac2d65c02ccaf94bb7941ddba1c56167180b953b5d80732bc9a6b39c2eb5d87"
+    },
+    {
+      "bytes": 8988,
+      "path": "core/wingman_fleet/lobby_evidence.py",
+      "sha256": "85d0882af9c557ffb91deace3a785622f54ca7a815010d051e5ebb31b0ab8bf6"
+    },
+    {
+      "bytes": 23175,
+      "path": "core/wingman_fleet/lobby_formation.py",
+      "sha256": "a80d8be24de7b953990f66ff62b5bd77efca97ba659d4a6b5256cd4ecc0f04f7"
+    },
+    {
+      "bytes": 10831,
+      "path": "core/wingman_fleet/lobby_invite.py",
+      "sha256": "771889f5aa752e5440c4c72f949dce2b545027b6f9bb5f503eca9ac6b982d928"
+    },
+    {
+      "bytes": 5886,
+      "path": "core/wingman_fleet/lobby_prepare.py",
+      "sha256": "f0e5108641cd228d3f7b19051f342f7edd9124309b3802e65c8295686dffbb30"
+    },
+    {
+      "bytes": 10511,
+      "path": "core/wingman_fleet/lobby_visual_report.py",
+      "sha256": "0d6a8b0aadb4456bce602e375fc370604100d6406bfe4b3ce9f61c4f8607d325"
+    },
+    {
+      "bytes": 2100,
+      "path": "core/wingman_fleet/match_proof.py",
+      "sha256": "8f5996c94d56870c41e5cad76b2d21045f9efc6fe54920a5508f6815c340f1bd"
+    },
+    {
+      "bytes": 23374,
+      "path": "core/wingman_fleet/models.py",
+      "sha256": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205"
+    },
+    {
+      "bytes": 16699,
+      "path": "core/wingman_fleet/pair_formation.py",
+      "sha256": "a2777d2b4f834e08c4bbf24002c84d7bbdadd10594744a72b736e31291a2c03e"
+    },
+    {
+      "bytes": 28151,
+      "path": "core/wingman_fleet/pair_fsm.py",
+      "sha256": "f71f68435bf9babf8e2b029de76a2d5b1303116d84c708e0f8e4ba895528cb68"
+    },
+    {
+      "bytes": 8106,
+      "path": "core/wingman_fleet/reasons.py",
+      "sha256": "88dc241d616993ef1c0cbdf0044d49f27a4a449d8b331b1c48f089d4400a7100"
+    },
+    {
+      "bytes": 6383,
+      "path": "core/wingman_fleet/roster.py",
+      "sha256": "65b49a17fa6a59c8992890cf1ef889a5700278483905269181d8eddd59738739"
+    },
+    {
+      "bytes": 23083,
+      "path": "core/wingman_fleet/run_fsm.py",
+      "sha256": "4f68ff4bf9c190b09f252f9421937e7ddbac0e46a2d95691bb75c7afd44b0c75"
+    },
+    {
+      "bytes": 10546,
+      "path": "core/wingman_fleet/server.py",
+      "sha256": "86cad72819d75dc427aa4741995859639f7e60e79b4fc615d8be82abc05a3832"
+    },
+    {
+      "bytes": 19644,
+      "path": "core/wingman_fleet/store.py",
+      "sha256": "df446c246172100e0f0d3b91dadaf398501689e9bbcb535dd510ffa8465830fe"
+    },
+    {
+      "bytes": 114,
+      "path": "data/import/maFiles/README.txt",
+      "sha256": "e5e5a3d7883767391b5b8de8726c6d0e8b793975330da73204cbcb685dfdd6d7"
+    },
+    {
+      "bytes": 12404,
+      "path": "leader-search-agents.patch",
+      "sha256": "21deaf6c0becc617f623655b7757d1884f5eae86cbed9553cd1558aa123600e3"
+    },
+    {
+      "bytes": 6059,
+      "path": "main.py",
+      "sha256": "21949adc4c0d4ee0178c32454cbe3271a2e43051a415ffdbe5e26b4b2891f4ab"
+    },
+    {
+      "bytes": 451,
+      "path": "modules/__init__.py",
+      "sha256": "393e0e34aca55456c42250a407b19329b3d59a434bfbf44ba4616876f91c8a95"
+    },
+    {
+      "bytes": 316,
+      "path": "modules/_fakes/__init__.py",
+      "sha256": "2eccc7b8b30c4822d531d85d1a41c9d5133763a6c335fa0eb55a7af4a0b93a53"
+    },
+    {
+      "bytes": 639,
+      "path": "modules/_fakes/combat.py",
+      "sha256": "c795272abd19878eb51b16d11cfd4f94fe5af1936dbbdd3adf8783eacdad087d"
+    },
+    {
+      "bytes": 679,
+      "path": "modules/_fakes/dm_runner.py",
+      "sha256": "ac0e665150d20717440a3a2526de19838914946012066b16dcb2dca6d4074d26"
+    },
+    {
+      "bytes": 678,
+      "path": "modules/_fakes/drop_picker.py",
+      "sha256": "6a85d260dd2a461524af0b0d43fe1622e7c175a62efae58fc05b5569e9668b4d"
+    },
+    {
+      "bytes": 771,
+      "path": "modules/_fakes/launcher.py",
+      "sha256": "f72034cd647e9d8b6e90fcad2c5fb224093f2af4fb5418129d75f7b7b81f257e"
+    },
+    {
+      "bytes": 748,
+      "path": "modules/_fakes/looter.py",
+      "sha256": "12e140f217a3ab5f0b409d6df3a1c34283c19d72d63d245c10b11f012e2b4cc0"
+    },
+    {
+      "bytes": 593,
+      "path": "modules/_fakes/timing.py",
+      "sha256": "4b707e058c878e1a93cfcd62a23d129b0f3d0c37073f24d426ba6b120f89caa6"
+    },
+    {
+      "bytes": 623,
+      "path": "modules/combat/__init__.py",
+      "sha256": "5b133fac7c83beb054217b70e307402228dee07beed2f50fbeb5dbb65de08a9c"
+    },
+    {
+      "bytes": 24953,
+      "path": "modules/combat/csgobot_ai.py",
+      "sha256": "2920229fa242454054a48b3a35aeeba54a7310882a5d532a7d928853ea939f52"
+    },
+    {
+      "bytes": 112,
+      "path": "modules/combat/errors.py",
+      "sha256": "e58a37b4be39fee6ac21084d94ce82320534d3abf2935548afa16ca54a9b596c"
+    },
+    {
+      "bytes": 2613,
+      "path": "modules/combat/factory.py",
+      "sha256": "8170caf854ad247a4013c35d7a3f3712ea8518adba5fbe48f4100b7b33e0240a"
+    },
+    {
+      "bytes": 1751,
+      "path": "modules/combat/phase.py",
+      "sha256": "6eeda1faf8ae2d2c8889b9f6e86d61d32e167b55432747eea89dc012678072bd"
+    },
+    {
+      "bytes": 2563,
+      "path": "modules/combat/simple.py",
+      "sha256": "03fe022774c8738aa58451b29cca9bf1691f5fafa4f05ede07154412bc2d0a36"
+    },
+    {
+      "bytes": 3360,
+      "path": "modules/dm_runner/__init__.py",
+      "sha256": "d441c6b5622490b277dd76133b936fde771006b8bdaf808c14430c97ea255ce9"
+    },
+    {
+      "bytes": 1061,
+      "path": "modules/dm_runner/autobuy.py",
+      "sha256": "59dca02a07db95ad2517722c5a57cc6e747552d0e0436e3751b9499a2cfaa6c3"
+    },
+    {
+      "bytes": 383,
+      "path": "modules/dm_runner/errors.py",
+      "sha256": "3541bce85c4c0b40afd97437d3418012cfe85d16a374190841232fdab297292c"
+    },
+    {
+      "bytes": 21059,
+      "path": "modules/dm_runner/navigate.py",
+      "sha256": "5b5ebc244f0057bfaaa05d6a16f44f66c4e7582ea57215f5939d8316bdd411b2"
+    },
+    {
+      "bytes": 2541,
+      "path": "modules/dm_runner/recovery.py",
+      "sha256": "b994f03285eaff986d412d5c6957af45249b0b06534acedf769240181a0a2138"
+    },
+    {
+      "bytes": 3642,
+      "path": "modules/dm_runner/team_join.py",
+      "sha256": "7c1297a36976d1791fd9407f1e53f70032a9d3cd676440292b784112399d32f1"
+    },
+    {
+      "bytes": 496,
+      "path": "modules/drop_picker/__init__.py",
+      "sha256": "43efc38f5753bee149b0e916bcaae481565f31a4b0395f28052ef7214686fdda"
+    },
+    {
+      "bytes": 1411,
+      "path": "modules/drop_picker/actions.py",
+      "sha256": "0baa90cd57d144be1ca032559bd934a65e903a2013e5065d4a513e752436f3ea"
+    },
+    {
+      "bytes": 2868,
+      "path": "modules/drop_picker/detector.py",
+      "sha256": "40de00270c2fc9ea601520adcf47901585a6a828b016bcc0b7688a04fdcd1865"
+    },
+    {
+      "bytes": 178,
+      "path": "modules/drop_picker/errors.py",
+      "sha256": "71538939366f99e1fd5dea57935d5028901b8bc4f2111cbf042f13eabeaeb5e1"
+    },
+    {
+      "bytes": 3184,
+      "path": "modules/drop_picker/ocr.py",
+      "sha256": "c50dd36c2aea9cc7f8403e0ccaaaa5a2468b45b37380623ae193dbdb95b8e416"
+    },
+    {
+      "bytes": 4147,
+      "path": "modules/drop_picker/pick.py",
+      "sha256": "195b514a1fecc902e74b4112a7fd22272f81a42af9485bb69932d54128bbffca"
+    },
+    {
+      "bytes": 4384,
+      "path": "modules/drop_picker/pricing.py",
+      "sha256": "353a4e7b44d187de2c6ec12c8d3ab013c61bac2533c843c51cff2f232e039447"
+    },
+    {
+      "bytes": 484,
+      "path": "modules/drop_picker/selection.py",
+      "sha256": "0cda5e316cb2c2158135eb8ecb3a9d64dd82b76783b99f295ee111b515bb8536"
+    },
+    {
+      "bytes": 3275,
+      "path": "modules/drop_picker/slots.py",
+      "sha256": "a5ca2a2755f02158f22e570a9cfe4317148587c845a396fc9aa49839448442f5"
+    },
+    {
+      "bytes": 2150,
+      "path": "modules/fake.py",
+      "sha256": "666cffcb270acff6b10304a892d2e929718d4b93ae494979d72e9b30460e312a"
+    },
+    {
+      "bytes": 165,
+      "path": "modules/fleet_accounts/__init__.py",
+      "sha256": "2a6f5c8116b977db1efe4852cdfaf90a97971dee9071312b02dabeb0bce97756"
+    },
+    {
+      "bytes": 29378,
+      "path": "modules/fleet_accounts/catalog.py",
+      "sha256": "3e4736cd5f3e1d87abc70031d778e1f6324bf28ca9ffeb77e259276e28de388d"
+    },
+    {
+      "bytes": 85,
+      "path": "modules/fleet_agent/__init__.py",
+      "sha256": "d8b63b4061cb0256f1a58e6a1a3ccca5e155e006624309916fd965beac8c28e6"
+    },
+    {
+      "bytes": 2905,
+      "path": "modules/fleet_agent/account_import.py",
+      "sha256": "15325454a3a995f5952176717a52b8949c90dfc6058c9bbb44d7327b59cee3b2"
+    },
+    {
+      "bytes": 29573,
+      "path": "modules/fleet_agent/account_launch.py",
+      "sha256": "fdedc30a9394a8a8f61d598c96a5796fb73ad6858e448c7bab1e5dc54789a7cb"
+    },
+    {
+      "bytes": 1108,
+      "path": "modules/fleet_agent/backend.py",
+      "sha256": "35936accd5797a6c9a16009adaf146be5f84743a78f36c8ba5c2a28c115e7b09"
+    },
+    {
+      "bytes": 1216,
+      "path": "modules/fleet_agent/capture_log.py",
+      "sha256": "bf4a0ea6d5f4dd4bad2cbb3e546cce51955847ea04a7726c45a7e1a2a42e9600"
+    },
+    {
+      "bytes": 4998,
+      "path": "modules/fleet_agent/credentials.py",
+      "sha256": "d76d96a44a6d2487074f4cec05f183ae5d67ac9f71db059d3a445c76570aebb0"
+    },
+    {
+      "bytes": 2797,
+      "path": "modules/fleet_agent/cs2_friend_code.py",
+      "sha256": "423f7a0e19bfc548f3c90055259fd107fa467fd7ed8e1e675d4ac1588f671a11"
+    },
+    {
+      "bytes": 5959,
+      "path": "modules/fleet_agent/enroll_code.py",
+      "sha256": "7931c6d90d4457f7ad3d00b9fff81d8e2c3b0b6cdaea600a984d7174929aa1b2"
+    },
+    {
+      "bytes": 7706,
+      "path": "modules/fleet_agent/gsi.py",
+      "sha256": "90a43298fa82e69501f8f4e3b2cfb7d0c106e66316d7dbc68054d6cf632633d7"
+    },
+    {
+      "bytes": 17674,
+      "path": "modules/fleet_agent/host.py",
+      "sha256": "b5854b86781da994457f1c6938adad78490a9f025ab28403ed690a911b12fd6a"
+    },
+    {
+      "bytes": 5287,
+      "path": "modules/fleet_agent/identity.py",
+      "sha256": "4842a9d6292f275e840758f43283ff3f4a7acfa9054894e8435c601636b4fa50"
+    },
+    {
+      "bytes": 2578,
+      "path": "modules/fleet_agent/incoming_invite.py",
+      "sha256": "d183d76a209844ce4b335c5845251128f72e6219a5b98362a24df4d169b26a37"
+    },
+    {
+      "bytes": 2355,
+      "path": "modules/fleet_agent/input_supervisor.py",
+      "sha256": "9a4d28335cb72e1e7326d2b346a01f4ec2cee0751ec8e1bb8c9602233ef080ad"
+    },
+    {
+      "bytes": 21342,
+      "path": "modules/fleet_agent/invite_accept.py",
+      "sha256": "2730b49764590666bc9b3cdfc9e42cae172650a99c0e5520fff76a30635fca64"
+    },
+    {
+      "bytes": 10208,
+      "path": "modules/fleet_agent/invite_aim.py",
+      "sha256": "5abaa6966a9978d14eb7e9d87d1a06341158d8001fad1252bafcc6b7f584f955"
+    },
+    {
+      "bytes": 7430,
+      "path": "modules/fleet_agent/invite_capture.py",
+      "sha256": "17383250623ccc659bd4555caf6f31c4bb5b7e79eb6d61b8483eb1c3a1058896"
+    },
+    {
+      "bytes": 5724,
+      "path": "modules/fleet_agent/invite_visual.py",
+      "sha256": "413c2cdf284ea881a2eabbbe6b6914616242bdd89ab8ee8de0cd87acd16b4b32"
+    },
+    {
+      "bytes": 11203,
+      "path": "modules/fleet_agent/invite_watch.py",
+      "sha256": "35d81c38e6b61c241c62d52862ca098fbea1b16b803e9b8163e70478f8b51417"
+    },
+    {
+      "bytes": 9653,
+      "path": "modules/fleet_agent/journal.py",
+      "sha256": "69a68096816d06da805a12649bdbe17b238d2be53d2e63ded24badc4cf2593a1"
+    },
+    {
+      "bytes": 7358,
+      "path": "modules/fleet_agent/launch_trace.py",
+      "sha256": "c0d713068aa128faed795c5c078b6ab806a88cdab4d2de5fd98f7d3ad138f582"
+    },
+    {
+      "bytes": 58957,
+      "path": "modules/fleet_agent/live.py",
+      "sha256": "9d1c66e6259c72318dce6c4f37805c4b3492160f14d14ff7a9d7d60f2d4d7a8c"
+    },
+    {
+      "bytes": 24537,
+      "path": "modules/fleet_agent/lobby_coords.py",
+      "sha256": "5a90fa081c6dc035d6bf3f75a6f2a7191457badc67e009a961b09f2df266e32a"
+    },
+    {
+      "bytes": 19372,
+      "path": "modules/fleet_agent/lobby_create.py",
+      "sha256": "b355dc047e634c92694ee0c6d450ac1b31a1975e232fa30ff665476eefcec664"
+    },
+    {
+      "bytes": 4178,
+      "path": "modules/fleet_agent/lobby_diag.py",
+      "sha256": "2078df0613fa06ff5e37749eb83153a504d1fd3a4f37eb5ccc337167afc1ae76"
+    },
+    {
+      "bytes": 30637,
+      "path": "modules/fleet_agent/lobby_invite.py",
+      "sha256": "2a937676c300f408aef51e4fcc8ab9eb779774e1b5ff688d0e29d44be588972e"
+    },
+    {
+      "bytes": 4451,
+      "path": "modules/fleet_agent/lobby_party.py",
+      "sha256": "c77c3730de0c1d64b0e9399ab010362e4f94297b037d49e5a845fe3a377cb921"
+    },
+    {
+      "bytes": 19087,
+      "path": "modules/fleet_agent/lobby_visual.py",
+      "sha256": "a6de8ab73bbd602870567e1857ba70b209e9d12d92bbf9291ba01ff9bca50c1d"
+    },
+    {
+      "bytes": 7214,
+      "path": "modules/fleet_agent/match_status.py",
+      "sha256": "798c247ae961081fc64eadbb95d4f1fea797db4a2c9e97c0f7436e679b6c2ca2"
+    },
+    {
+      "bytes": 18922,
+      "path": "modules/fleet_agent/observe.py",
+      "sha256": "3db9ca81355662581a8e85937ed6e22ecccfa31c4ee0817195dc1b54c4ece866"
+    },
+    {
+      "bytes": 6060,
+      "path": "modules/fleet_agent/preflight.py",
+      "sha256": "df3a6cf1a4226c5fbc6dad5449097c8c00bc64f1a5b77f4a19f1c5f7359c00af"
+    },
+    {
+      "bytes": 5154,
+      "path": "modules/fleet_agent/processes.py",
+      "sha256": "b2dbbd31bb63bba693942786aa23686f21b3a8e8b45a6bcbf52069a489ffa014"
+    },
+    {
+      "bytes": 2474,
+      "path": "modules/fleet_agent/search_timer.py",
+      "sha256": "2f127d9d74f95d5f0a40ef500559668c2df1269895aa280ea405eefb4ae6e8c1"
+    },
+    {
+      "bytes": 11466,
+      "path": "modules/fleet_agent/search_watch.py",
+      "sha256": "f7df7215a6f81cfd986b1892eab8cb7bf395101f542250eeb476d72df570883a"
+    },
+    {
+      "bytes": 76328,
+      "path": "modules/fleet_agent/service.py",
+      "sha256": "627d29d7aef2be6350fac88962a004a43db508b0356a9e8fc95099e4f9cd7899"
+    },
+    {
+      "bytes": 11163,
+      "path": "modules/fleet_agent/sidebar_open.py",
+      "sha256": "0874f11c07742a6eb21b1e76e935d1b32b642d977707aef97c31b25a0f13aad2"
+    },
+    {
+      "bytes": 17427,
+      "path": "modules/fleet_agent/simulation.py",
+      "sha256": "6c4c12d6fe014da827ff888035876999f608056a0ba26206c56c6124b5141d73"
+    },
+    {
+      "bytes": 4056,
+      "path": "modules/fleet_agent/steam_id_bind.py",
+      "sha256": "d9a204d716dc31b3f35cd340fd3a145f4eacff9e69f2c269fc1aabca87927391"
+    },
+    {
+      "bytes": 10661,
+      "path": "modules/fleet_agent/tls_cert.py",
+      "sha256": "31aa7425db878275ad144a8237b3557ddb898049fc6bfceac03bb404bbfacde3"
+    },
+    {
+      "bytes": 2632,
+      "path": "modules/fleet_agent/transport.py",
+      "sha256": "d398233ffcaf98b11f8b00708dcddbe15d864de9fd1b15b86ca5ba14f33b538b"
+    },
+    {
+      "bytes": 7497,
+      "path": "modules/launcher/__init__.py",
+      "sha256": "a3d2faad0e40ea9017a4fa58f1935f8656d0fc0ddeab11d6779cdc0dccf3e6ab"
+    },
+    {
+      "bytes": 1553,
+      "path": "modules/launcher/cleanup.py",
+      "sha256": "45fc26b35ead64a53c60d6c46df3ca97d97bc11d89b5ebc8601293d5eddf3350"
+    },
+    {
+      "bytes": 6208,
+      "path": "modules/launcher/cs2.py",
+      "sha256": "5e109c5b562f6191647380e37ed588f462a25006c7e988f01bc087249a47bcb6"
+    },
+    {
+      "bytes": 174,
+      "path": "modules/launcher/errors.py",
+      "sha256": "efe3e287048a1e50fb49542eb916ecb91f6d084bb7717db17b78f03a488391c4"
+    },
+    {
+      "bytes": 2448,
+      "path": "modules/launcher/options.py",
+      "sha256": "05b2aab6300b244a18e3a5f796990ab38c763540b14178e10950917b58412a18"
+    },
+    {
+      "bytes": 1392,
+      "path": "modules/launcher/proxy_check.py",
+      "sha256": "2715108c42894fd3b78b23a00730e623b6108830f0c7d0d6c52a423dd2f4c0f1"
+    },
+    {
+      "bytes": 1808,
+      "path": "modules/launcher/steam.py",
+      "sha256": "91c6f78a9c488352694d30af88601aed1e305a9049f511e59414a3d174651e10"
+    },
+    {
+      "bytes": 6073,
+      "path": "modules/launcher/steam_auth.py",
+      "sha256": "d727b5354476cc09b511beb8fc516a8b66609a3f56a21742c7256dc5ab10875d"
+    },
+    {
+      "bytes": 3817,
+      "path": "modules/launcher/steam_coords.py",
+      "sha256": "63382155b08c7cf9d5dc86878edaad491f038cc94cbf39cad64588cfe6cb3344"
+    },
+    {
+      "bytes": 30227,
+      "path": "modules/launcher/steam_gui_login.py",
+      "sha256": "cad286adc9f80e386679f28d2544814f2c815460f7c84a7feae2e6dd48fd0835"
+    },
+    {
+      "bytes": 2031,
+      "path": "modules/launcher/steam_main_coords.py",
+      "sha256": "7475cbe87c76d66fc3444aa34fd03d121f0ee24bfec0a77053444b3fcbc2ca11"
+    },
+    {
+      "bytes": 7251,
+      "path": "modules/launcher/steam_promo_dismiss.py",
+      "sha256": "7bf44d7459e375475839023d6218d5b5ff3b30af8419ee07e5596d5bf7801593"
+    },
+    {
+      "bytes": 4468,
+      "path": "modules/launcher/totp.py",
+      "sha256": "a24f4702bafd407768577c941f51c46b85c08a69b5b02a3b35213a5b734293ce"
+    },
+    {
+      "bytes": 265,
+      "path": "modules/level_detector/__init__.py",
+      "sha256": "644bb0f1e49c87531297b9b102fb102ff6a43f8104306a96b5541904a5b9bdf4"
+    },
+    {
+      "bytes": 3866,
+      "path": "modules/level_detector/detector.py",
+      "sha256": "db9738ec51fee4a111065df47537968a5cafaab496afd7033456bfea3d259d70"
+    },
+    {
+      "bytes": 260,
+      "path": "modules/level_detector/result.py",
+      "sha256": "f462eb577ea80324215780c5b0666c2bd8c73179b25d553c6aff39804d1a871c"
+    },
+    {
+      "bytes": 5214,
+      "path": "modules/level_detector/watch.py",
+      "sha256": "78b2aa0c0a9593df117e3eb7c7c91dc9d13d5a236ee3109963ca804c21161d59"
+    },
+    {
+      "bytes": 2117,
+      "path": "modules/level_service.py",
+      "sha256": "b91f21933f14645b01838d2135e78638916d9b29207cf2ee8300c1ae8beac6ca"
+    },
+    {
+      "bytes": 3215,
+      "path": "modules/looter/__init__.py",
+      "sha256": "596b3725f545bf3017044ff49f0afdfb31ae0a6a2a244b267325c3df940ca7da"
+    },
+    {
+      "bytes": 181,
+      "path": "modules/looter/errors.py",
+      "sha256": "f636f397c6ccce1ef62f6808cb7937bcc446b4ac2caa5ffbc4e0dd16e2fd804e"
+    },
+    {
+      "bytes": 3473,
+      "path": "modules/looter/runner.py",
+      "sha256": "36b7faa19cf9bb380d530d19e99465cc4cffaf7a63dc42e9e2b3e165feae4d42"
+    },
+    {
+      "bytes": 1044,
+      "path": "modules/nav_metrics/__init__.py",
+      "sha256": "ffd140b36959cf0e935575d374f13aa87229081125d914d81b0a7a65769aef2b"
+    },
+    {
+      "bytes": 4960,
+      "path": "modules/nav_metrics/aggregate.py",
+      "sha256": "7b266b1040bdc051a63932b370bdcdfbf247b95d11d133e10447615321e57fad"
+    },
+    {
+      "bytes": 5619,
+      "path": "modules/nav_metrics/collector.py",
+      "sha256": "d2760559e080f84b051393c7751319974dea001b3d29612139d5fd5a51e13c08"
+    },
+    {
+      "bytes": 1228,
+      "path": "modules/nav_metrics/ingest.py",
+      "sha256": "2d45eecda0207568d781a3fe7451975ef5a4cbfea5aca0b53e10878726c02c4a"
+    },
+    {
+      "bytes": 1591,
+      "path": "modules/nav_metrics/push_client.py",
+      "sha256": "a3578340b98c611831dd86705d14d92aa36f28d8072884f3f0ff91468ff8d183"
+    },
+    {
+      "bytes": 7236,
+      "path": "modules/nav_metrics/store.py",
+      "sha256": "1d06a82ee336b4eed40be48ebfe0eb47e75c47945980cbc87cf3997c87c51c87"
+    },
+    {
+      "bytes": 428,
+      "path": "modules/nav_pack/__init__.py",
+      "sha256": "def4285b1fc5e87b71cd4babf56bca482bcef515bac9b2627a7ccf77133182ec"
+    },
+    {
+      "bytes": 6478,
+      "path": "modules/nav_pack/editor.py",
+      "sha256": "ea321b7a865ce6e5987c57ee3ece9718597f2b17d93102151c694fe18b835e08"
+    },
+    {
+      "bytes": 5407,
+      "path": "modules/nav_pack/radar_overlay.py",
+      "sha256": "89595ed3c5dd516b3b45caf6cb82c55798f4781db9f5f772bf9143d75763dd40"
+    },
+    {
+      "bytes": 655,
+      "path": "modules/telegram/__init__.py",
+      "sha256": "e833ca6413f4b7649548dd15d8a4f40d92e6be2e8f150e3a358e8b9440610f64"
+    },
+    {
+      "bytes": 4783,
+      "path": "modules/telegram/client.py",
+      "sha256": "f293de58a2f89333a33391444f05a0f2b67bab4db997e779e76e4a286ddfdaa9"
+    },
+    {
+      "bytes": 150,
+      "path": "modules/telegram/errors.py",
+      "sha256": "5472f4e7752f1bcb3d52b6f0dd92b0a08be64ae5ccc3e996e7474a0c7ed50b63"
+    },
+    {
+      "bytes": 3445,
+      "path": "modules/telegram/notify.py",
+      "sha256": "8425f54bc8343626241f45b9bc94765343f3a56cc4e306f0f52e686cecbf777d"
+    },
+    {
+      "bytes": 674,
+      "path": "modules/ui_nav/__init__.py",
+      "sha256": "494340d305fea150c1ff07b4a2a8707bc3911e3c64601851df29f4237f73ecfe"
+    },
+    {
+      "bytes": 11996,
+      "path": "modules/ui_nav/actions.py",
+      "sha256": "ecf50a84727ed5ce138b2500bd3c5da535b3eeab9595c64ad27cca9a1666bdec"
+    },
+    {
+      "bytes": 1465,
+      "path": "modules/ui_nav/artifacts.py",
+      "sha256": "f58434419281fc9bb3edef9091987ddaa90307a861b18bc2160f85b2aa49eeda"
+    },
+    {
+      "bytes": 3113,
+      "path": "modules/ui_nav/capture.py",
+      "sha256": "6ac08dafddaeeea96512853d8669e1d25a86a6adc4ac85ecefe651a204920e0c"
+    },
+    {
+      "bytes": 5140,
+      "path": "modules/ui_nav/coords.py",
+      "sha256": "ea5523456292cfb3661fc53b43d3bd686454b01c0490b6b94aaeb3a62a4884e8"
+    },
+    {
+      "bytes": 1836,
+      "path": "modules/ui_nav/cs2_console.py",
+      "sha256": "8d3af140e3459607f74ac60ef522398ae62390843c8c87aa55884d6d1f9704a1"
+    },
+    {
+      "bytes": 6739,
+      "path": "modules/ui_nav/cs2_modal_dismiss.py",
+      "sha256": "e22e428429094b554391694e7146fe8fad4041ffa29db8e5c963b92914edad6a"
+    },
+    {
+      "bytes": 11207,
+      "path": "modules/ui_nav/detectors.py",
+      "sha256": "d53f1e356d250d589288db951a592716d87d709be29941152990a670172a4f9f"
+    },
+    {
+      "bytes": 3492,
+      "path": "modules/ui_nav/driver.py",
+      "sha256": "0543fa7fcd2b6cad8f53240a31671a44070b740f27a63cd6256924d9d4f19b63"
+    },
+    {
+      "bytes": 209,
+      "path": "modules/ui_nav/errors.py",
+      "sha256": "be365dee8e14e254ce518411b1774bd5a18ef5ca92a43988fd29ffd9102357c1"
+    },
+    {
+      "bytes": 4137,
+      "path": "modules/ui_nav/game_keys.py",
+      "sha256": "372655b384a8d6bc6d8cb28ff13e02863bc3597026ebab4b032e16e0f795d468"
+    },
+    {
+      "bytes": 5756,
+      "path": "modules/ui_nav/menu_labels.py",
+      "sha256": "e0dc8a85e24ac5a639525ab6cff256caceb43e818fd4537d716c5744dbb6aeb5"
+    },
+    {
+      "bytes": 8736,
+      "path": "modules/ui_nav/steam_window.py",
+      "sha256": "bd7c2582d7af4f0640f495645d4fd10c2ea8279b5a0c9209859502db13afa31f"
+    },
+    {
+      "bytes": 9094,
+      "path": "modules/ui_nav/window.py",
+      "sha256": "34379a539b2c5ab7b2bcfd8a44e4245db007462f24fc4840bc10d72b93a0de21"
+    },
+    {
+      "bytes": 741,
+      "path": "modules/utils/__init__.py",
+      "sha256": "6b46940a72074ae965c02252f6c3e5409a10b813d7b00258a3b213cb0e60aacd"
+    },
+    {
+      "bytes": 205,
+      "path": "modules/utils/errors.py",
+      "sha256": "b9c53ad37aade9f7e0ae925eb89c5e8da964d42cba1ece6ab145683e73f95cab"
+    },
+    {
+      "bytes": 1819,
+      "path": "modules/utils/kill.py",
+      "sha256": "da904362314e3af8f3415e0d42d1aa8f68b6262d916a8d936c204f7eb8e4a5aa"
+    },
+    {
+      "bytes": 1234,
+      "path": "modules/utils/recovery.py",
+      "sha256": "73dabe4cd84bcaf6ae7a17b9dc6e750f732c2e624df420d4a4906d634ff1410b"
+    },
+    {
+      "bytes": 4149,
+      "path": "modules/utils/windows.py",
+      "sha256": "0887fe04851aaf88b95e20e96492ee001b5510b923436129f1bb0683f865f94f"
+    },
+    {
+      "bytes": 714,
+      "path": "modules/vault/__init__.py",
+      "sha256": "a6d80dd6a7deaa11c20cf159f09eb3c050617e0b35f70a46045f33da162341d8"
+    },
+    {
+      "bytes": 3814,
+      "path": "modules/vault/cli.py",
+      "sha256": "260957ab7fe24a83c62fb9c3a4fc56b1290f0cae4d8c400588cf2e66c3b26a16"
+    },
+    {
+      "bytes": 987,
+      "path": "modules/vault/crypto.py",
+      "sha256": "b111a8ad6193100feb08dc61809c7800970835e96c3d49a09dc920a35c412518"
+    },
+    {
+      "bytes": 7628,
+      "path": "modules/vault/fsm_import.py",
+      "sha256": "0c78bc78d846f9f4fd0e6cdbdfabf8842b4c37bbc2cb7cc603d326f49dded7be"
+    },
+    {
+      "bytes": 896,
+      "path": "modules/vault/mafile.py",
+      "sha256": "ed08b6b2ce1fc7822f1455c92baa61907c9b03686f566c43db96e9e948e3e3fa"
+    },
+    {
+      "bytes": 678,
+      "path": "modules/vault/models.py",
+      "sha256": "d1fc6844b6001ad63f56d3444a0ad3d1c7d1468bbc449aafc688c81eb6b9e353"
+    },
+    {
+      "bytes": 8721,
+      "path": "modules/vault/store.py",
+      "sha256": "3d4c9607207aab51135f1e73127867e5581ec6b2d0ad8622bc7a427148885cd3"
+    },
+    {
+      "bytes": 72,
+      "path": "modules/wingman/__init__.py",
+      "sha256": "78c0b46c62da3d96066a7c618be15d497c04c1bc070d99c02166c8d541277268"
+    },
+    {
+      "bytes": 3497,
+      "path": "modules/wingman/economy.py",
+      "sha256": "79fea7a12bdf5b1d3b326630a4b78612868e1d957987a0e35f981ff959c3d9e6"
+    },
+    {
+      "bytes": 5604,
+      "path": "modules/wingman/engine.py",
+      "sha256": "04a06adbde1576cd6f367f97d664cc5c34bf04a3e957d5eae8f80066fe04629b"
+    },
+    {
+      "bytes": 1237,
+      "path": "modules/wingman/maps.py",
+      "sha256": "bd52eb2b92c5b31e5bf50f0803ebd64d1722c1da96cb2ba3ed3bb60ab063e1b6"
+    },
+    {
+      "bytes": 517,
+      "path": "modules/wingman/readiness.py",
+      "sha256": "6210f76f661c08344ddaad278cd5ea20eeb4dbb3b83089b84fb00e1bc8d84063"
+    },
+    {
+      "bytes": 388,
+      "path": "modules/wingman/session.py",
+      "sha256": "d8a4322efaf8d6d3e7f5e3a81e280561f4c29760d3bcb32cb273b3c57819092e"
+    },
+    {
+      "bytes": 1558,
+      "path": "modules/wingman/setup.py",
+      "sha256": "fa070a2a9575d94158e6f57b4207c0f7f81b22aa528e277555adf0bcd33cca18"
+    },
+    {
+      "bytes": 8041,
+      "path": "modules/wingman/telemetry.py",
+      "sha256": "4c14be7a11f4837c83295ba07ebba75082329704daa25709fdef395a44839d04"
+    },
+    {
+      "bytes": 2494,
+      "path": "modules/wingman/test_session.py",
+      "sha256": "f982de13d45d1cfa85530d09db197232986c1865c1f138197c9a3be467801761"
+    },
+    {
+      "bytes": 3701,
+      "path": "modules/wingman/visual.py",
+      "sha256": "01e604e6eeb5b95f4b901fd2515c1380abba243c3685d6c05890c1f436eb65cc"
+    },
+    {
+      "bytes": 9791,
+      "path": "pc03-console-diag-update/install.py",
+      "sha256": "f0d74bbf72e1d8d68a67063ca6ba23c5cd88963199849a46941bfa6ddfaf9a64"
+    },
+    {
+      "bytes": 14120,
+      "path": "pc03-console-diag-update/payload/console_diag.py",
+      "sha256": "3a4bdd316fca9bd3aadf48a1b427d3803786026ee619997b2dcd9044da88a8f7"
+    },
+    {
+      "bytes": 9024,
+      "path": "pc03-console-lifecycle-update/install.py",
+      "sha256": "a4bb168ad63ee5e722d08348ccfa2954d30ce703ee9688583b7aedd4ee5a7413"
+    },
+    {
+      "bytes": 12124,
+      "path": "pc03-console-monitor-update/install.py",
+      "sha256": "7167eb0d913e7419a79a2043aa0735621d65c35429684bd8425f7a49eccaba1b"
+    },
+    {
+      "bytes": 9239,
+      "path": "pc03-console-sync-update/install.py",
+      "sha256": "86928c8408b7e7826497cacf89f9f263c6cd272cf632150164b106221f94f6c6"
+    },
+    {
+      "bytes": 3707,
+      "path": "pc03-match-confirm-update/install.py",
+      "sha256": "a46f72d5aed92a2540ebc115bb3cef8f111a756405f624d228495e1a96ddae24"
+    },
+    {
+      "bytes": 5320,
+      "path": "pc03-match-confirm-update/update_match_confirm.py",
+      "sha256": "745dfbe859951cf7022d497620bbb154d0ffc8c68a8a4108cf32e3f68980089b"
+    },
+    {
+      "bytes": 58089,
+      "path": "pc03-search-timer-update/baseline/live.py",
+      "sha256": "85eb0ff1079361932842da48549072d1d0feb51a286071af9b6689f20b60584f"
+    },
+    {
+      "bytes": 20685,
+      "path": "pc03-search-timer-update/baseline/models.py",
+      "sha256": "3548765d258f78471744a679e7cddd92313544a1afc55d8acaec2e5a7bd7ae8b"
+    },
+    {
+      "bytes": 3972,
+      "path": "pc03-search-timer-update/install.py",
+      "sha256": "84f771d6a9ba255ee801809d93b12d2a5e57680921e21f905d6ea35b45f000eb"
+    },
+    {
+      "bytes": 58313,
+      "path": "pc03-search-timer-update/payload/live.py",
+      "sha256": "a997a03d988cefa4cd021f41cf98fd5495f9538690cdcf81dba03467cf9a5bea"
+    },
+    {
+      "bytes": 21353,
+      "path": "pc03-search-timer-update/payload/models.py",
+      "sha256": "df28d5dc19975f554dfd180eb73a4f4066a979f076d578c8412ad6b1dd9f8720"
+    },
+    {
+      "bytes": 2474,
+      "path": "pc03-search-timer-update/payload/search_timer.py",
+      "sha256": "2f127d9d74f95d5f0a40ef500559668c2df1269895aa280ea405eefb4ae6e8c1"
+    },
+    {
+      "bytes": 269,
+      "path": "requirements.txt",
+      "sha256": "f5047f9c65d14b8f923250214802fb09e754af40458524899aa8b6b5b090c7f4"
+    },
+    {
+      "bytes": 566,
+      "path": "resources/launch_options.txt",
+      "sha256": "4537414a2e79c34bbe2177a281a37efda62e876eccee65a9f0d41bef024e88ba"
+    },
+    {
+      "bytes": 779,
+      "path": "resources/nav/packs/inferno_visual.yaml",
+      "sha256": "94f8a9cb1918bcbef7afd5208388de4322612fcfa22291a5e3e7dea85cbb5bb1"
+    },
+    {
+      "bytes": 2334,
+      "path": "resources/ui_nav/coords_1280x720.yaml",
+      "sha256": "59278ed5e7270e5097e4d625b7a5465e5e6f1a17c3c49068436bb3a41357a9e4"
+    },
+    {
+      "bytes": 1082,
+      "path": "resources/ui_nav/coords_360x270.yaml",
+      "sha256": "63b7e043f1e284b998eed3f4dd28b3a109a27183bc6576bf705a67efe00dacaa"
+    },
+    {
+      "bytes": 701,
+      "path": "resources/ui_nav/drop_slots_1280x720.yaml",
+      "sha256": "086fc3622e1fffcc1a0d5a9131c94622ebb604f3f31d54b1e966685b11dc3386"
+    },
+    {
+      "bytes": 664,
+      "path": "resources/ui_nav/drop_slots_360x270.yaml",
+      "sha256": "d12d072d336db9bb6330b2d50bbcc5698bf0032301a3bac4d1a65a3f6ba4d945"
+    },
+    {
+      "bytes": 268,
+      "path": "resources/ui_nav/level_probes.yaml",
+      "sha256": "2fb5dfa67bbd280af9a1754bad75058d223d1873d97236d91cae9c7c362d1557"
+    },
+    {
+      "bytes": 391,
+      "path": "resources/ui_nav/level_probes_1280x720.yaml",
+      "sha256": "4a0c6687095c59095d91fae91ff27269f71470238d5ab2f17879a180da8151c6"
+    },
+    {
+      "bytes": 2645,
+      "path": "resources/ui_nav/menu_labels/deathmatch.png",
+      "sha256": "4cdcfd563d2bbcfde6ba7533e10fbe24061165d7f8016cfc4cd5da6f6a8a1669"
+    },
+    {
+      "bytes": 3529,
+      "path": "resources/ui_nav/menu_labels/loadout.png",
+      "sha256": "0122b8e7ec0a09dabffa28454e9f09d16875fa92613974158da1207fbe18aa14"
+    },
+    {
+      "bytes": 2356,
+      "path": "resources/ui_nav/menu_labels/matchmaking.png",
+      "sha256": "4deb1cec8212577b3c71c2061f3e1ace7ea9734a68340d56596d905293d41114"
+    },
+    {
+      "bytes": 2217,
+      "path": "resources/ui_nav/menu_labels/news.png",
+      "sha256": "acd1b782dc2cb884911ca52ed21c4b9f2e7a17a289ef54645be3eec156b900ae"
+    },
+    {
+      "bytes": 2470,
+      "path": "resources/ui_nav/menu_labels/play.png",
+      "sha256": "1fa771a55a88258b74009319d81f9df2f67c2bbe04071b605b9a71e8cacc7811"
+    },
+    {
+      "bytes": 609,
+      "path": "resources/ui_nav/steam_login_1920x1080.yaml",
+      "sha256": "96b0eaa163a572c69c9aeca7011b7ddc09752bc5b0d37092f9e39f4c54f51887"
+    },
+    {
+      "bytes": 607,
+      "path": "resources/ui_nav/steam_login_705x440.yaml",
+      "sha256": "7dedfab4233d911f9d299f54c313f61a84fb4e91d4935d53b27f5c906251452b"
+    },
+    {
+      "bytes": 238,
+      "path": "resources/ui_nav/steam_main_default.yaml",
+      "sha256": "3fd63db7336df5a3802ec522c7afe308b1180af46d79be6ffbe83bbcee291420"
+    },
+    {
+      "bytes": 1764,
+      "path": "resources/ui_nav/wingman_fleet.yaml",
+      "sha256": "e479219ce1e28456cae0c1a36a3d1a88a662ff101ff3675334b973e3ac1fc628"
+    },
+    {
+      "bytes": 1493,
+      "path": "resources/wingman/hud_ru_1280/manifest.json",
+      "sha256": "c0d48db218c08f15e1b831334ec6ff26754f3d32b4d3274096adf0b4ec2c167e"
+    },
+    {
+      "bytes": 4494,
+      "path": "resources/wingman/inferno/ingress.json",
+      "sha256": "4e4ed518291d8595e4fcc2d423e86d424b509d81e804344a2552f5827f621716"
+    },
+    {
+      "bytes": 11968,
+      "path": "resources/wingman/inferno/ingress_evidence.json",
+      "sha256": "deb7c1ef926e26c1a7e5e40d058c048c02355ce8f264bbb421d46950521a0e4f"
+    },
+    {
+      "bytes": 2431,
+      "path": "resources/wingman/inferno/navigation.json",
+      "sha256": "85910f3ad9265d3fa9376adcb494ef1ff521ad716f2265dd91f363726052a33d"
+    },
+    {
+      "bytes": 2088,
+      "path": "resources/wingman/inferno/objectives.json",
+      "sha256": "88e461b0540548e5dc855aef09b8d87074af062981b328773788d59854073b53"
+    },
+    {
+      "bytes": 32225,
+      "path": "resources/wingman/nuke/calibration-report.json",
+      "sha256": "c07b75d1e3aeece7f42b1bb799c1438cb390b24188e7b5829c1c38ae0cac7100"
+    },
+    {
+      "bytes": 106,
+      "path": "resources/wingman/nuke/ingress.json",
+      "sha256": "e1838beab3c12adc08ce5f338967309f423d9b73e0602ab0d24534ed19d9c7c9"
+    },
+    {
+      "bytes": 11681,
+      "path": "resources/wingman/nuke/lower/atlas.json",
+      "sha256": "61bd2775510e9f37a6b0b8177067d3f03c02ab519444368f1fd8df33b90bb60e"
+    },
+    {
+      "bytes": 4498,
+      "path": "resources/wingman/nuke/navigation.json",
+      "sha256": "82878068cb6f7761ba049a38b257055a002482595fdcb5821d5867797585c5b1"
+    },
+    {
+      "bytes": 2577,
+      "path": "resources/wingman/nuke/objectives.json",
+      "sha256": "a7c515b7c642b97731ed4647e97d357e1eef6993e5a32cfb6f978614f9c6a103"
+    },
+    {
+      "bytes": 1161,
+      "path": "resources/wingman/nuke/upper/atlas.json",
+      "sha256": "a0fbe6df916dcf1c3415997f4d6c48c29e1a54a6acbf111a99b6f8941efafa25"
+    },
+    {
+      "bytes": 30224,
+      "path": "resources/wingman/nuke/validation-report.json",
+      "sha256": "ac5df66a9a2f302026f1de5603f5175d4f7b0b2c5db7ecfe37e97e68db71c126"
+    },
+    {
+      "bytes": 34860,
+      "path": "tests/test_fleet_account_launch.py",
+      "sha256": "996d73cb9d10aeb6391f3484cad603cc2eb35f11ce9da9db9b0c34f4d567342a"
+    },
+    {
+      "bytes": 4625,
+      "path": "tests/test_fleet_steam_auth_states.py",
+      "sha256": "00a3dcf6dbcd700afdec82d7cd665d3b54b307572bdab5df81666a51d4bc6fd1"
+    },
+    {
+      "bytes": 2210,
+      "path": "tools/check_pc03_config.py",
+      "sha256": "758fc26ccad444cbcc1c9593bc220f6d95536edca81724577f218aaf636ad770"
+    },
+    {
+      "bytes": 2333,
+      "path": "update_wingman_maps.py",
+      "sha256": "23e884c47e6544f1120df21e1c111654435c24f2a8487620b9cc7b3571b9d413"
+    },
+    {
+      "bytes": 2093,
+      "path": "vendor/csgobot/fleet_gate.py",
+      "sha256": "92bbfdae2001c441a2464c81faf926f6110f132811d77d2caf7a4b5ce955ab99"
+    },
+    {
+      "bytes": 59275,
+      "path": "vendor/looter/package-lock.json",
+      "sha256": "622e35629f230bccc932603b2182f03a0ef6fbf2af1627dae48e89bca4f94a07"
+    },
+    {
+      "bytes": 200,
+      "path": "vendor/looter/package.json",
+      "sha256": "66a86fe9cba7a86e94d4a099530beb936849d630e2e28be20b21f30a0b682c60"
+    },
+    {
+      "bytes": 1510,
+      "path": "vendor/looter/steam_login.js",
+      "sha256": "e032e1d808722c163d3eb1965432e41310608004c5eb0bfd2dcf3468405ad512"
+    },
+    {
+      "bytes": 918,
+      "path": "vendor/looter/totp_once.js",
+      "sha256": "8b0614774836d6f5e0ddbe376f3b83277c658e6cc313f5871823601f574f9430"
+    }
+  ],
+  "inventory_counts": {
+    "duplicate": 40,
+    "excluded": 63,
+    "redacted": 2,
+    "service": 13194,
+    "unchanged": 266
+  },
+  "inventory_files": 13565,
+  "key_sha256": {
+    "core/wingman_fleet/console_diag.py": "0b08124993294ab50e1e4d4428007dc8cda5349af6794050a4b7d94c764c490b",
+    "core/wingman_fleet/models.py": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205",
+    "modules/fleet_agent/live.py": "9d1c66e6259c72318dce6c4f37805c4b3492160f14d14ff7a9d7d60f2d4d7a8c",
+    "modules/fleet_agent/service.py": "627d29d7aef2be6350fac88962a004a43db508b0356a9e8fc95099e4f9cd7899",
+    "resources/ui_nav/wingman_fleet.yaml": "e479219ce1e28456cae0c1a36a3d1a88a662ff101ff3675334b973e3ac1fc628"
+  },
   "pc_id": "PC03",
-  "protocol_version": null,
+  "protocol_version": 4,
+  "sanitized_paths": [
+    "agents/PC03/agent-releases-v2/stage1/pc01/manifest.json",
+    "agents/PC03/tools/check_pc03_config.py"
+  ],
   "schema": 1,
   "scope": "agents/PC03",
-  "snapshot_sha256": null,
+  "snapshot_sha256": "07331b39ac1ca07f99da41541218a200fcf48e6979ad93ef56a0f9dcd535ea98",
+  "source_archive": "PC03.rar",
   "source_layout": "CS2_Agent_PC03",
-  "status": "pending"
+  "status": "captured"
 }

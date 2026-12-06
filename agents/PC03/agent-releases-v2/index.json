@@ -1,0 +1,183 @@
+{
+  "computers": {},
+  "hashes": {
+    "PC02": {
+      "service": {
+        "source": "bec949c4f0d77fe71e6448a34e64f818b66f330f10808b802533a9ab672bee42",
+        "stage1": "627b60de7bb96027ccaa92ed7926ce5145914647b952f9ebd6beffb1efb0f1b6",
+        "stage2": "4ef35b2557bab10d3f40dd7e1ed901b589f39ac3a855981fa457e76913dedd78"
+      },
+      "live": {
+        "source": "0ece69547278aebd4a5852aef98d96e2dafec3fa7b7e0f64a959908e0c1cbb5a",
+        "stage1": "8659ac48c6889a3247bae4e9800e55fd77b91ada57d927e8d5d15fc80850d202",
+        "stage2": "a971d6d6631e8ea46c091551df25f5f199bafe45c066d69cbeb1cbd638fedc12"
+      },
+      "models": {
+        "source": "94327d91bcf9d46a027f5849f89bf9de2d5f4febc781afbe7ac19de08f38fd82",
+        "stage1": "2b0b5a0d93e3f74482f82af7d1016823abafa0a26d25e4ec6f35a02c73651d02"
+      }
+    },
+    "PC03": {
+      "service": {
+        "source": "9dfd5370d8f446e12aaade451ba88d24d185ba7fb55ce738f74ffcb1ade89520",
+        "stage1": "a8afd662062daad57da3616f6b088d1cf15d1a2b90111aaefeabc01be0fddb2c",
+        "stage2": "ee3fe111c630337df58906d09f7ab4abc75490f280bf9ce6b469605548b7292e"
+      },
+      "live": {
+        "source": "a997a03d988cefa4cd021f41cf98fd5495f9538690cdcf81dba03467cf9a5bea",
+        "stage1": "c0126b8cc4e60508bdf0ee10c27a08a42a1db7a3e8a0ec7c5af94f35bb30b6bf",
+        "stage2": "9d1c66e6259c72318dce6c4f37805c4b3492160f14d14ff7a9d7d60f2d4d7a8c"
+      },
+      "models": {
+        "source": "40ca8219d1e46d7f9359e879228fbba9538fa5e3cffa82d7b44c920e8963011d",
+        "stage1": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205"
+      }
+    },
+    "PC04": {
+      "service": {
+        "source": "6861428e8d3edf820de5f49ec6b8f8174c9402dec683ad8770ad884d55677ec0",
+        "stage1": "b4715cba927db3c9c3fe747ae16baa3c868fcb8db103afecb98d390bb6328492"
+      },
+      "live": {
+        "source": "f05549b9f27c2d3ad8c5ff25d4a1c5733c7a2e6afd92e1192ceec1825f096939",
+        "stage1": "0017fef10fad552e0dba08975a87e66d3a21973269f4432abbe5ae86fea544b6"
+      },
+      "models": {
+        "source": "40ca8219d1e46d7f9359e879228fbba9538fa5e3cffa82d7b44c920e8963011d",
+        "stage1": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205"
+      }
+    },
+    "PC01": {
+      "coordinator": {
+        "source": "187461fc256cdffe5b65ce1d3b236121ae0876f1b0afc228e26b2888a80a9296",
+        "stage1": "4452bd0c3a5560b340813f23607b0c83fd26abc6a29a014549efc0f4e4ccc10e"
+      },
+      "live": {
+        "source": "fc004c7a7e822a4c4f398e8739f65ec28968fd45fe41ef5297066d206cc1b028",
+        "stage1": "2524bb6e00d85184ada4e22f3570ef20b4a4db2bde64d0543d2d72f7fdba1936"
+      },
+      "models": {
+        "source": "6270f2e1b9ea42ace1cf326462d303e43f1904426b4feaa3085a0bde57a71dbe",
+        "stage1": "7d60d21d9fe6255e291022348befdef7dd89ffdd8719eacce8bd9e23b576e838"
+      }
+    }
+  },
+  "functions": {
+    "PC01 coordinator": {
+      "added": [],
+      "removed": []
+    },
+    "PC01 live": {
+      "added": [
+        "WindowsBackend._accept_button"
+      ],
+      "removed": []
+    },
+    "PC01 models": {
+      "added": [],
+      "removed": []
+    },
+    "PC02 service stage1": {
+      "added": [
+        "AgentService._search_bound"
+      ],
+      "removed": []
+    },
+    "PC02 service stage2": {
+      "added": [
+        "AgentService._is_search_cancel"
+      ],
+      "removed": []
+    },
+    "PC02 live stage1": {
+      "added": [
+        "WindowsBackend._accept_button"
+      ],
+      "removed": []
+    },
+    "PC02 live stage2": {
+      "added": [],
+      "removed": []
+    },
+    "PC02 models": {
+      "added": [],
+      "removed": []
+    },
+    "PC03 service stage1": {
+      "added": [
+        "AgentService._search_bound"
+      ],
+      "removed": []
+    },
+    "PC03 service stage2": {
+      "added": [
+        "AgentService._is_search_cancel"
+      ],
+      "removed": []
+    },
+    "PC03 live stage1": {
+      "added": [
+        "WindowsBackend._accept_button"
+      ],
+      "removed": []
+    },
+    "PC03 live stage2": {
+      "added": [],
+      "removed": []
+    },
+    "PC03 models": {
+      "added": [],
+      "removed": []
+    },
+    "PC04 service": {
+      "added": [
+        "AgentService._search_accept"
+      ],
+      "removed": []
+    },
+    "PC04 live": {
+      "added": [
+        "WindowsBackend._accept_button"
+      ],
+      "removed": []
+    },
+    "PC04 models": {
+      "added": [],
+      "removed": []
+    }
+  },
+  "preserved": {
+    "PC02 service": {
+      "class _LeaderSearchCancel": true,
+      "def _is_leader_search": true
+    },
+    "PC03 service": {
+      "class _LeaderSearchCancel": true,
+      "def _is_leader_search": true
+    },
+    "PC02 live": {
+      "def _leader_go": true,
+      "def _party_invite": true,
+      "class SearchTimerWatch": false
+    },
+    "PC03 live": {
+      "def analyze_lobby_frame": false,
+      "def _incoming_observation": true,
+      "def _leader_go": true,
+      "win32process": true
+    },
+    "PC04 live": {
+      "def analyze_lobby_frame": false,
+      "def _incoming_observation": true,
+      "win32process": true
+    },
+    "PC04 service absent": {
+      "_LeaderSearchCancel": true,
+      "def _is_search_cancel": true,
+      "def _leader_go": true
+    },
+    "PC02 live has no lobby analysis": true,
+    "PC04 live has no leader go": true,
+    "PC03 and PC04 models stayed different from PC02": true
+  }
+}

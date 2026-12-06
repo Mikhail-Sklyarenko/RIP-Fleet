@@ -1,0 +1,236 @@
+--- a/modules/fleet_agent/live.py
++++ b/modules/fleet_agent/live.py
+@@ -820,6 +820,8 @@
+         return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.CS2_NOT_RUNNING.value, "timeout")
+ 
+     def _ui(self, cmd: Command, ctx: ExecContext) -> CommandResult:
++        if cmd.type is CommandType.START_SEARCH and cmd.params.get("leader_search") is True:
++            return self._leader_go(cmd, ctx)
+         if not self.observer.calibrated:
+             return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.CALIBRATION_MISSING.value,
+                                  "wingman_fleet.yaml")
+@@ -984,6 +986,81 @@
+         except Exception:
+             return
+ 
++    def _leader_go(self, cmd: Command, ctx: ExecContext) -> CommandResult:
++        """One Esc at T-500 ms, then one click on the green GO button at T."""
++        if not self.observer.calibrated:
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.CALIBRATION_MISSING.value,
++                                 "wingman_fleet.yaml")
++        try:
++            start_at = float(cmd.params.get("start_at_coordinator") or 0)
++        except (TypeError, ValueError):
++            start_at = 0.0
++        if start_at <= 0:
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.COMMAND_FAILED.value,
++                                 "нет времени клика")
++        esc_at = start_at - 0.5
++        if ctx.coordinator_time() >= esc_at:
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.SEARCH_DESYNC.value,
++                                 "команда пришла после времени Esc")
++        supervisor = getattr(self, "inputs", None)
++        try:
++            if supervisor is None:
++                return self._leader_go_body(cmd, ctx, esc_at, start_at)
++            with supervisor.ui("leader_search"):
++                return self._leader_go_body(cmd, ctx, esc_at, start_at)
++        except InputBusy as exc:
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.INPUT_BUSY.value, str(exc))
++        except Exception as exc:
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.COMMAND_FAILED.value, repr(exc))
++
++    def _leader_go_body(self, cmd: Command, ctx: ExecContext, esc_at: float, start_at: float) -> CommandResult:
++        if not self._wait_until(ctx, esc_at):
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.OPERATOR_STOP.value, "отменено до клика")
++        if not self._press_one_escape():
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.COMMAND_FAILED.value, "Esc не отправлен")
++        if ctx.cancel.is_set() or not self._wait_until(ctx, start_at):
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.OPERATOR_STOP.value, "отменено до клика")
++        if not self._green_button_ready():
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.COMMAND_FAILED.value,
++                                 "кнопка ИГРАТЬ не подтверждена")
++        if ctx.cancel.is_set():
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.OPERATOR_STOP.value, "отменено до клика")
++        point = self.observer.click_point("start_search")
++        if point is None:
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.CALIBRATION_MISSING.value, "start_search")
++        if not self._click_start_search(point):
++            return CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.COMMAND_FAILED.value, "клик не отправлен")
++        return CommandResult(
++            cmd.command_id, ResultStatus.COMPLETED, "", "click_sent",
++            {"point": "start_search", "x": point[0], "y": point[1]},
++        )
++
++    def _wait_until(self, ctx: ExecContext, when: float) -> bool:
++        while ctx.coordinator_time() < when - 0.02:
++            if ctx.cancel.is_set():
++                return False
++            time.sleep(min(0.05, max(0.0, when - ctx.coordinator_time())))
++        return not ctx.cancel.is_set()
++
++    def _press_one_escape(self) -> bool:
++        from modules.ui_nav.actions import press_escape
++        from modules.ui_nav.window import find_cs2_hwnd
++        press_escape(find_cs2_hwnd())
++        return True
++
++    def _green_button_ready(self) -> bool:
++        from modules.ui_nav.menu_labels import start_button_available
++        image = self._grab()
++        self._last_image = image
++        return bool(image is not None and start_button_available(image))
++
++    def _click_start_search(self, point: tuple[int, int]) -> bool:
++        from modules.ui_nav.actions import click_client
++        from modules.ui_nav.coords import Point
++        from modules.ui_nav.window import find_cs2_hwnd
++        click_client(find_cs2_hwnd(), Point(*point))
++        return True
++
+     def _click_seq(self, cmd: Command, ctx: ExecContext, names: list[str], *, paste: str = "") -> CommandResult:
+         try:
+             from modules.ui_nav.actions import click_client, paste_text
+--- a/modules/fleet_agent/service.py
++++ b/modules/fleet_agent/service.py
+@@ -48,6 +48,21 @@
+     def is_set(self) -> bool:
+         if (self._stuck or self._source.is_set() or self._service.epoch != self._epoch
+                 or self._service.session_stopped):
++            self._stuck = True
++        return self._stuck
++
++
++class _LeaderSearchCancel:
++    """Cancel for one leader-search operation. The session latch does not set it."""
++
++    def __init__(self, service: "AgentService", operation_id: str):
++        self._service = service
++        self._operation_id = operation_id
++        self._stuck = False
++
++    def is_set(self) -> bool:
++        if (self._stuck or self._service._stop.is_set()
++                or self._operation_id in self._service._cancelled_leader_searches):
+             self._stuck = True
+         return self._stuck
+ 
+@@ -78,6 +93,7 @@
+         self.queue: deque[Command] = deque()
+         self.current: Command | None = None
+         self.cancel = threading.Event()
++        self._cancelled_leader_searches: set[str] = set()
+         self._lock = threading.RLock()
+         self._wake = threading.Event()
+         self._stop = threading.Event()
+@@ -368,6 +384,9 @@
+         self._rotate_run(str(resp.get("run_id", "")))
+         if not self.session_stopped and not self._fail_closed and not self._stop.is_set():
+             self.cancel.clear()
++        cancel_search = str(resp.get("leader_search_cancel") or "")
++        if cancel_search:
++            self._cancelled_leader_searches.add(cancel_search)
+         if isinstance(invite, dict):
+             self._start_invite(invite)
+         commands = tuple(Command.from_dict(raw) for raw in resp.get("commands") or ())
+@@ -434,8 +453,21 @@
+             self.journal.finish(CommandResult(cmd.command_id, ResultStatus.EXPIRED, Reason.COMMAND_TIMEOUT.value,
+                                               "received after its deadline"))
+             return
+-        if cmd.type not in ASSIGNMENT_COMMANDS and self.run_id and cmd.run_id and cmd.run_id != self.run_id:
++        leader_search = self._is_leader_search(cmd)
++        if (not leader_search and cmd.type not in ASSIGNMENT_COMMANDS and self.run_id and cmd.run_id
++                and cmd.run_id != self.run_id):
+             self._fail(cmd, Reason.OPERATOR_STOP.value, "stale run")
++            return
++        if leader_search:
++            operation = str(cmd.params.get("operation_id") or "")
++            with self._lock:
++                rejected = self._stop.is_set() or operation in self._cancelled_leader_searches
++                if not rejected:
++                    self.queue.append((cmd, self.epoch))
++                    self._wake.set()
++            if rejected:
++                detail = "отменено до клика" if operation in self._cancelled_leader_searches else "cancelled"
++                self._fail(cmd, Reason.OPERATOR_STOP.value, detail)
+             return
+         if cmd.type in ASSIGNMENT_COMMANDS:
+             self._run(cmd)
+@@ -487,19 +519,33 @@
+     def _cancel_view(self, epoch: int) -> _CommandCancel:
+         return _CommandCancel(self.cancel, epoch, self)
+ 
++    def _is_leader_search(self, cmd: Command) -> bool:
++        return cmd.type is CommandType.START_SEARCH and cmd.params.get("leader_search") is True
++
+     def _run(self, cmd: Command, epoch: int | None = None) -> None:
++        leader_search = self._is_leader_search(cmd)
+         if cmd.type in ASSIGNMENT_COMMANDS and (self._stop.is_set() or self._fail_closed):
+             self._fail(cmd, Reason.OPERATOR_STOP.value, "agent is stopped")
+             return
+-        if cmd.type not in URGENT and cmd.type not in ASSIGNMENT_COMMANDS:
++        if leader_search:
++            operation = str(cmd.params.get("operation_id") or "")
++            bound = self.epoch if epoch is None else epoch
++            if self._stop.is_set() or bound != self.epoch or operation in self._cancelled_leader_searches:
++                detail = "отменено до клика" if operation in self._cancelled_leader_searches else "cancelled"
++                self._fail(cmd, Reason.OPERATOR_STOP.value, detail)
++                return
++            view = _LeaderSearchCancel(self, operation)
++        elif cmd.type not in URGENT and cmd.type not in ASSIGNMENT_COMMANDS:
+             with self._lock:
+                 bound = self.epoch if epoch is None else epoch
+                 stale = self.cancel.is_set() or self.session_stopped or bound != self.epoch
+             if stale:
+                 self._fail(cmd, Reason.OPERATOR_STOP.value, "cancelled")
+                 return
++            view = self._cancel_view(bound)
+         else:
+             bound = self.epoch
++            view = self._cancel_view(bound)
+         if observer_test_enabled() and cmd.type not in _OBSERVER_ALLOWED:
+             self.log(f"agent: refused {cmd.type.value} in the read-only invite observer")
+             self.journal.finish(CommandResult(
+@@ -507,7 +553,6 @@
+                 "read-only invite observer does not control CS2",
+             ))
+             return
+-        view = self._cancel_view(bound)
+         cancelled_before = view.is_set()
+         ctx = ExecContext(view, self.coordinator_time, lambda: self.lease_attempt)
+         try:
+@@ -533,7 +578,7 @@
+             result = CommandResult(cmd.command_id, ResultStatus.FAILED, Reason.COMMAND_FAILED.value, repr(exc))
+         if result.command_id != cmd.command_id:
+             result = replace(result, command_id=cmd.command_id)
+-        if result.succeeded and view.is_set() and not cancelled_before:
++        if result.succeeded and view.is_set() and not cancelled_before and not leader_search:
+             detail = "effect not confirmed after cancel"
+             if result.detail:
+                 detail = f"{detail}: {result.detail}"
+@@ -1382,14 +1427,21 @@
+                     if not self.queue:
+                         return
+                     cmd, cmd_epoch = self.queue.popleft()
+-                    if cmd_epoch != self.epoch or self.cancel.is_set() or self.session_stopped:
++                    leader_search = self._is_leader_search(cmd)
++                    operation = str(cmd.params.get("operation_id") or "")
++                    if cmd_epoch != self.epoch or self._stop.is_set():
++                        stale = True
++                    elif leader_search:
++                        stale = operation in self._cancelled_leader_searches
++                    else:
++                        stale = self.cancel.is_set() or self.session_stopped
++                    if stale:
+                         self.current = None
+-                        stale = True
+                     else:
+-                        stale = False
+                         self.current = cmd
+                 if stale:
+-                    self._fail(cmd, Reason.OPERATOR_STOP.value, "cancelled")
++                    detail = "отменено до клика" if leader_search and operation in self._cancelled_leader_searches else "cancelled"
++                    self._fail(cmd, Reason.OPERATOR_STOP.value, detail)
+                     continue
+                 try:
+                     self._run(cmd, cmd_epoch)

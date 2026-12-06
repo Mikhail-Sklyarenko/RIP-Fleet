@@ -1,0 +1,56 @@
+# UI coords for CS2 @ 1280x720 — Panorama RU windowed (AI Farm PC)
+# calibration: operator screenshots 2026-06 (1024x599 client → mapped to 1280x720 base)
+meta:
+  base_width: 1280
+  base_height: 720
+  calibration: armoryfarm_operator_2026-06
+  cs2_build: "2025-06 Panorama RU @ 1280x720 windowed (ИГРАТЬ + БОЙ НАСМЕРТЬ)"
+  note: "team_random recalibrated 2026-06 from team_select_ru screenshot (СЛУЧАЙНЫЙ ВЫБОР)"
+
+clicks:
+  main_menu_play: {x: 663, y: 20}
+  mode_deathmatch: {x: 667, y: 95}
+  mode_wingman: {x: 760, y: 90}
+  map_inferno: {x: 520, y: 310}
+  start_search: {x: 1125, y: 691}
+  cancel_search: {x: 640, y: 430}
+  accept_match: {x: 560, y: 390}
+  leave_match: {x: 1255, y: 19}
+  leave_lobby: {x: 80, y: 688}
+  team_random: {x: 1152, y: 688}
+  invite_open: {x: 1210, y: 90}
+  accept_invite: {x: 700, y: 400}
+
+detectors:
+  main_menu:
+    - {x: 663, y: 43, rgb: [160, 205, 224], tolerance: 70}
+    - {x: 663, y: 20, rgb: [255, 254, 255], tolerance: 70}
+  searching:
+    - {x: 640, y: 360, rgb: [200, 200, 200], tolerance: 70}
+    - {x: 640, y: 266, rgb: [160, 160, 160], tolerance: 65}
+  in_dm:
+    - {x: 640, y: 16, rgb: [255, 255, 255], tolerance: 70}
+    - {x: 52, y: 704, rgb: [14, 17, 28], tolerance: 40}
+  team_select:
+    - {x: 1152, y: 688, rgb: [241, 243, 247], tolerance: 70}
+    - {x: 1020, y: 688, rgb: [255, 255, 255], tolerance: 70}
+  spawn_invuln:
+    - {x: 640, y: 579, rgb: [197, 180, 160], tolerance: 55}
+    - {x: 640, y: 603, rgb: [253, 250, 243], tolerance: 55}
+    - {x: 560, y: 579, rgb: [202, 186, 170], tolerance: 55}
+  level_up:
+    - {x: 640, y: 192, rgb: [255, 210, 60], tolerance: 70}
+    - {x: 640, y: 253, rgb: [40, 120, 200], tolerance: 80}
+  wingman_play:
+    - {x: 760, y: 90, rgb: [250, 250, 250], tolerance: 70}
+  wingman_searching:
+    - {x: 640, y: 360, rgb: [200, 200, 200], tolerance: 70}
+    - {x: 640, y: 266, rgb: [160, 160, 160], tolerance: 65}
+  wingman_confirm:
+    - {x: 640, y: 340, rgb: [255, 255, 255], tolerance: 40}
+    - {x: 640, y: 284, rgb: [58, 184, 85], tolerance: 40}
+  wingman_result:
+    - {x: 640, y: 240, rgb: [240, 240, 240], tolerance: 70}
+  wingman_modal:
+    - {x: 640, y: 400, rgb: [52, 56, 68], tolerance: 18}
+    - {x: 700, y: 360, rgb: [52, 56, 68], tolerance: 18}
