@@ -1,0 +1,4 @@
+11/26 15:40:26 [Client] CheckServerReservation: 1 @ =[A:1:1001:52696] (1 conn)
+11/26 15:40:26 [SteamNetSockets] Received Steam datagram ticket for server steamid:90000000000001001 vport 0. match_id=3800000000000001001
+11/26 15:40:41 ChangeGameUIState: CSGO_GAME_UI_STATE_MAINMENU -> CSGO_GAME_UI_STATE_LOADINGSCREEN
+11/26 15:40:46 ChangeGameUIState: CSGO_GAME_UI_STATE_LOADINGSCREEN -> CSGO_GAME_UI_STATE_INGAME

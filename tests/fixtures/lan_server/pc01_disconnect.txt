@@ -1,0 +1,1 @@
+[NetSteamConn] Closing Steam Net Connection on socket 'client' to 192.0.2.20:27015 (1002 NETWORK_DISCONNECT_DISCONNECT_BY_USER)

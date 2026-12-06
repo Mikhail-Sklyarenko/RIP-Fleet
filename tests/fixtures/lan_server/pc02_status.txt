@@ -1,0 +1,9 @@
+Server: Running [192.0.2.20:27015]
+Client: Connected [loopback:1]
+map : de_inferno
+---players---
+0 "Helper"
+1 "Hastings"
+2 "Mayer"
+3 "Walt"
+#end

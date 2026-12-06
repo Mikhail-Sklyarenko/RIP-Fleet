@@ -1,0 +1,113 @@
+{
+  "map_id": "de_dust2",
+  "script_id": "dust2",
+  "display_name": "Dust II",
+  "pos_x": -2476,
+  "pos_y": 3239,
+  "scale": 4.4,
+  "rotate": 1,
+  "zoom": 1.1,
+  "radar_size_px": 1024,
+  "landmarks": {
+    "t_spawn": {
+      "x": 0.39,
+      "y": 0.91
+    },
+    "ct_spawn": {
+      "x": 0.62,
+      "y": 0.21
+    },
+    "bombsite_a": {
+      "x": 0.8,
+      "y": 0.16
+    },
+    "bombsite_b": {
+      "x": 0.21,
+      "y": 0.12
+    },
+    "mid": {
+      "x": 0.52,
+      "y": 0.48
+    },
+    "long": {
+      "x": 0.3,
+      "y": 0.7
+    },
+    "short": {
+      "x": 0.55,
+      "y": 0.28
+    },
+    "tunnel": {
+      "x": 0.22,
+      "y": 0.3
+    },
+    "long_a": {
+      "x": 0.72,
+      "y": 0.35
+    },
+    "tunnel_upper": {
+      "x": 0.2,
+      "y": 0.22
+    },
+    "mid_upper": {
+      "x": 0.52,
+      "y": 0.38
+    },
+    "long_doors": {
+      "x": 0.28,
+      "y": 0.55
+    },
+    "mid_doors": {
+      "x": 0.48,
+      "y": 0.52
+    },
+    "b_doors": {
+      "x": 0.18,
+      "y": 0.18
+    },
+    "under_a": {
+      "x": 0.78,
+      "y": 0.28
+    },
+    "t_ramp": {
+      "x": 0.42,
+      "y": 0.75
+    },
+    "a_ramp": {
+      "x": 0.72,
+      "y": 0.25
+    },
+    "near_a": {
+      "x": 0.75,
+      "y": 0.2
+    },
+    "outside_tunnel": {
+      "x": 0.28,
+      "y": 0.35
+    },
+    "tunnel_stairs": {
+      "x": 0.2,
+      "y": 0.25
+    },
+    "ledge": {
+      "x": 0.58,
+      "y": 0.32
+    },
+    "pit": {
+      "x": 0.45,
+      "y": 0.55
+    }
+  },
+  "source": "cs2-map-icons",
+  "source_url": "https://github.com/MurkyYT/cs2-map-icons",
+  "radar_info_url": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/main/data/radar_info/de_dust2.txt",
+  "radar_hud": {
+    "typical_center": [
+      129,
+      130
+    ],
+    "typical_radius": 108,
+    "profile": "large_radar_2026_09"
+  },
+  "hud_ref_places": 22
+}
