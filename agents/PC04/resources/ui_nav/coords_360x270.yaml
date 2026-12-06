@@ -1,0 +1,29 @@
+# UI coords for CS2 @ 360x270 — Panorama RU (small window). Calibrate: docs/DM_NAV_COORDS.md
+meta:
+  base_width: 360
+  base_height: 270
+  cs2_build: "2025-06 Panorama RU @ 360x270 (ArmoryFarm ИГРАТЬ recalibrated)"
+
+clicks:
+  main_menu_play: {x: 217, y: 14}
+  mode_deathmatch: {x: 72, y: 145}
+  start_search: {x: 268, y: 248}
+  leave_match: {x: 340, y: 12}
+  team_random: {x: 324, y: 258}
+
+detectors:
+  main_menu:
+    - {x: 217, y: 26, rgb: [238, 169, 41], tolerance: 70}
+    - {x: 218, y: 13, rgb: [228, 228, 228], tolerance: 70}
+  searching:
+    - {x: 180, y: 135, rgb: [200, 200, 200], tolerance: 70}
+    - {x: 180, y: 100, rgb: [160, 160, 160], tolerance: 65}
+  in_dm:
+    - {x: 180, y: 6, rgb: [255, 255, 255], tolerance: 70}
+    - {x: 15, y: 264, rgb: [14, 17, 28], tolerance: 40}
+  team_select:
+    - {x: 180, y: 6, rgb: [62, 91, 113], tolerance: 55}
+    - {x: 324, y: 258, rgb: [241, 243, 247], tolerance: 60}
+  level_up:
+    - {x: 180, y: 72, rgb: [255, 210, 60], tolerance: 70}
+    - {x: 180, y: 95, rgb: [40, 120, 200], tolerance: 80}
