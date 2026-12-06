@@ -1,0 +1,11 @@
+{
+  "app_version": null,
+  "files": [],
+  "pc_id": "PC02",
+  "protocol_version": null,
+  "schema": 1,
+  "scope": "agents/PC02",
+  "snapshot_sha256": null,
+  "source_layout": "app",
+  "status": "pending"
+}

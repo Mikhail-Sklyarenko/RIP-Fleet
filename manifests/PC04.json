@@ -1,0 +1,11 @@
+{
+  "app_version": null,
+  "files": [],
+  "pc_id": "PC04",
+  "protocol_version": null,
+  "schema": 1,
+  "scope": "agents/PC04",
+  "snapshot_sha256": null,
+  "source_layout": "CS2_Agent_PC04",
+  "status": "pending"
+}
