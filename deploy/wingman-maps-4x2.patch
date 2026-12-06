@@ -1,0 +1,24 @@
+--- a/modules/fleet_agent/lobby_coords.py
++++ b/modules/fleet_agent/lobby_coords.py
+@@ -23,13 +23,14 @@
+ NEUTRAL = (150, 450)
+ WINGMAN_TAB = (457, 79, 519, 99)
+ MAPS = (
+-    ("Debris", 334, 144),
+-    ("El Dorado", 472, 144),
+-    ("Poseidon", 611, 144),
+-    ("Overpass", 749, 144),
+-    ("Vertigo", 886, 144),
+-    ("Nuke", 1027, 144),
+-    ("Inferno", 1159, 144),
++    ("Cobblestone", 422, 130),
++    ("Inferno", 639, 130),
++    ("Nuke", 857, 130),
++    ("Overpass", 1075, 130),
++    ("Vertigo", 422, 399),
++    ("Debris", 639, 399),
++    ("El Dorado", 857, 399),
++    ("Poseidon", 1075, 399),
+ )
+ INFERNO = "Inferno"
+ # A selected Wingman tab measured about 0.73, so a cutoff of 0.73 can reject 0.728.

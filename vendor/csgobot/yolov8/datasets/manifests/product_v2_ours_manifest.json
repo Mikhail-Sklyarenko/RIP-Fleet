@@ -1,0 +1,60 @@
+{
+  "dataset_root": "product_v2_ours",
+  "class_names": [
+    "c",
+    "ch",
+    "t",
+    "th"
+  ],
+  "sources": [
+    "ours=vendor\\csgobot\\yolov8\\datasets\\sources\\our_cs2",
+    "hf=C:\\Users\\Operator\\Downloads\\R.I.P.-Panel\\vendor\\csgobot\\yolov8\\datasets\\sources\\hf_converted"
+  ],
+  "splits": {
+    "train": {
+      "images": 4068,
+      "labels": 4068,
+      "boxes": 6905,
+      "class_counts": {
+        "0": 2672,
+        "1": 2247,
+        "2": 1131,
+        "3": 855
+      }
+    },
+    "val": {
+      "images": 45,
+      "labels": 45,
+      "boxes": 77,
+      "class_counts": {
+        "0": 29,
+        "1": 11,
+        "2": 25,
+        "3": 12
+      }
+    },
+    "test": {
+      "images": 1842,
+      "labels": 1842,
+      "boxes": 4527,
+      "class_counts": {
+        "0": 290,
+        "1": 187,
+        "2": 2130,
+        "3": 1920
+      }
+    }
+  },
+  "totals": {
+    "images": 5955,
+    "labels": 5955,
+    "boxes": 11509,
+    "class_counts": {
+      "0": 2991,
+      "1": 2445,
+      "2": 3286,
+      "3": 2787
+    }
+  },
+  "dataset_hash_sha256": "316b004a3d85cc3f3f82136610a89f1ce802c494b37ec7cae93ff168a6b854ec"
+}

@@ -1,0 +1,28 @@
+{
+  "computer": "PC03",
+  "stage": 2,
+  "release": "v2-search-cancel",
+  "app": "C:\\CS2_Agent_PC03",
+  "marker": "PATCH_OK_PC03_SEARCH_CANCEL",
+  "backup_prefix": "backup-pc03-search-cancel-",
+  "receipt": "stage2-receipt.json",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "modules/fleet_agent/service.py",
+      "source_sha256": "a8afd662062daad57da3616f6b088d1cf15d1a2b90111aaefeabc01be0fddb2c",
+      "result_sha256": "ee3fe111c630337df58906d09f7ab4abc75490f280bf9ce6b469605548b7292e",
+      "payload": "payload/service.py"
+    },
+    {
+      "relative": "modules/fleet_agent/live.py",
+      "source_sha256": "c0126b8cc4e60508bdf0ee10c27a08a42a1db7a3e8a0ec7c5af94f35bb30b6bf",
+      "result_sha256": "9d1c66e6259c72318dce6c4f37805c4b3492160f14d14ff7a9d7d60f2d4d7a8c",
+      "payload": "payload/live.py"
+    }
+  ],
+  "requires_receipt": {
+    "name": "stage1-receipt.json",
+    "release": "v2-accept"
+  }
+}

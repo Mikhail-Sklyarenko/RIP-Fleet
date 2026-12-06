@@ -1,0 +1,88 @@
+{
+  "computer": "PC02",
+  "stage": 2,
+  "app": "C:\\CS2_Agent_PC02\\app",
+  "marker": "PATCH_OK_PC02_SEARCH_CANCEL",
+  "backup_prefix": "backup-pc02-search-cancel-",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "modules/fleet_agent/service.py",
+      "mode": "splice",
+      "sources": [
+        "bec949c4f0d77fe71e6448a34e64f818b66f330f10808b802533a9ab672bee42"
+      ],
+      "after_backup": {
+        "backup_prefix": "backup-pc02-accept-",
+        "source_sha256": "bec949c4f0d77fe71e6448a34e64f818b66f330f10808b802533a9ab672bee42"
+      },
+      "require_contains": [
+        "class _LeaderSearchCancel",
+        "def _search_bound"
+      ],
+      "already_contains": [
+        "def _is_search_cancel",
+        "class _LeaderSearchCancel"
+      ],
+      "result_contains": [
+        "def _is_search_cancel",
+        "def _search_bound",
+        "class _LeaderSearchCancel"
+      ],
+      "result_absent": [],
+      "replacements": [
+        {
+          "old": "                                              \"received after its deadline\"))\n            return\n        leader_search = self._search_bound(cmd)\n        if (not leader_search and cmd.type not in ASSIGNMENT_COMMANDS and self.run_id and cmd.run_id\n",
+          "new": "                                              \"received after its deadline\"))\n            return\n        if self._is_search_cancel(cmd):\n            with self._lock:\n                if self._stop.is_set():\n                    rejected = True\n                else:\n                    rejected = False\n                    self.queue.append((cmd, self.epoch))\n                    self._wake.set()\n            if rejected:\n                self._fail(cmd, Reason.OPERATOR_STOP.value, \"cancelled\")\n            return\n        leader_search = self._search_bound(cmd)\n        if (not leader_search and cmd.type not in ASSIGNMENT_COMMANDS and self.run_id and cmd.run_id\n"
+        },
+        {
+          "old": "                and bool(cmd.params.get(\"operation_id\")))\n\n    def _run(self, cmd: Command, epoch: int | None = None) -> None:\n",
+          "new": "                and bool(cmd.params.get(\"operation_id\")))\n\n    def _is_search_cancel(self, cmd: Command) -> bool:\n        \"\"\"The cancel click for a search whose GO click was already sent.\"\"\"\n        return (cmd.type is CommandType.CANCEL_SEARCH and cmd.run_id == \"leader-search\"\n                and bool(cmd.params.get(\"operation_id\")))\n\n    def _run(self, cmd: Command, epoch: int | None = None) -> None:\n"
+        },
+        {
+          "old": "        leader_search = self._search_bound(cmd)\n        if cmd.type in ASSIGNMENT_COMMANDS and (self._stop.is_set() or self._fail_closed):\n            self._fail(cmd, Reason.OPERATOR_STOP.value, \"agent is stopped\")\n",
+          "new": "        if self._is_search_cancel(cmd):\n            if self._stop.is_set() or self._fail_closed:\n                self._fail(cmd, Reason.OPERATOR_STOP.value, \"cancelled\")\n                return\n            view = threading.Event()\n            leader_search = False\n        else:\n            leader_search = self._search_bound(cmd)\n        if cmd.type in ASSIGNMENT_COMMANDS and (self._stop.is_set() or self._fail_closed):\n            self._fail(cmd, Reason.OPERATOR_STOP.value, \"agent is stopped\")\n"
+        },
+        {
+          "old": "                return\n            view = _LeaderSearchCancel(self, operation)\n        elif cmd.type not in URGENT and cmd.type not in ASSIGNMENT_COMMANDS:\n            with self._lock:\n                bound = self.epoch if epoch is None else epoch\n",
+          "new": "                return\n            view = _LeaderSearchCancel(self, operation)\n        elif not self._is_search_cancel(cmd) and cmd.type not in URGENT and cmd.type not in ASSIGNMENT_COMMANDS:\n            with self._lock:\n                bound = self.epoch if epoch is None else epoch\n"
+        },
+        {
+          "old": "                return\n            view = self._cancel_view(bound)\n        else:\n            bound = self.epoch\n            view = self._cancel_view(bound)\n",
+          "new": "                return\n            view = self._cancel_view(bound)\n        elif not self._is_search_cancel(cmd):\n            bound = self.epoch\n            view = self._cancel_view(bound)\n"
+        },
+        {
+          "old": "                    if cmd_epoch != self.epoch or self._stop.is_set():\n                        stale = True\n                    elif leader_search:\n                        stale = operation in self._cancelled_leader_searches\n",
+          "new": "                    if cmd_epoch != self.epoch or self._stop.is_set():\n                        stale = True\n                    elif self._is_search_cancel(cmd):\n                        stale = False\n                    elif leader_search:\n                        stale = operation in self._cancelled_leader_searches\n"
+        }
+      ]
+    },
+    {
+      "relative": "modules/fleet_agent/live.py",
+      "mode": "copy",
+      "variants": [
+        {
+          "name": "live-pc02",
+          "payload": "payload/live.py",
+          "source_sha256": "0ece69547278aebd4a5852aef98d96e2dafec3fa7b7e0f64a959908e0c1cbb5a",
+          "result_sha256": "9eac3519214963c5c74f3bc259c3357234fda8e2012e1f404325dc8e1a554f4d",
+          "must_contain": [
+            "if cmd.type is CommandType.CANCEL_SEARCH and cmd.params.get(\"operation_id\"):",
+            "def _leader_go",
+            "def _party_invite",
+            "SearchTimerWatch"
+          ],
+          "must_not_contain": [
+            "lobby_coords",
+            "single_cycle",
+            "analyze_lobby_frame"
+          ]
+        }
+      ],
+      "refused": {
+        "a997a03d988cefa4cd021f41cf98fd5495f9538690cdcf81dba03467cf9a5bea": "this is the other computer's live.py",
+        "6fec90184531239080c05e51b46cb2eaa93d74d30bffb634f2d1252b8bd01f4d": "this is the other computer's prepared live.py"
+      }
+    }
+  ]
+}

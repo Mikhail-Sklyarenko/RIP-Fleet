@@ -1,0 +1,68 @@
+{
+  "computer": "PC03",
+  "stage": 2,
+  "app": "C:\\CS2_Agent_PC03",
+  "marker": "PATCH_OK_PC03_SEARCH_CANCEL",
+  "backup_prefix": "backup-pc03-search-cancel-",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "modules/fleet_agent/service.py",
+      "mode": "copy",
+      "variants": [
+        {
+          "name": "service-ungated",
+          "payload": "payload/service-ungated.py",
+          "source_sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c",
+          "result_sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af",
+          "must_contain": [
+            "def _is_search_cancel",
+            "def _search_bound",
+            "class _LeaderSearchCancel"
+          ],
+          "must_not_contain": []
+        },
+        {
+          "name": "service-ticket",
+          "payload": "payload/service-ticket.py",
+          "source_sha256": "55b10abb4e62e330b3042c27f5e2d4135c4a57f62b865c955556e6dd943b5709",
+          "result_sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc",
+          "must_contain": [
+            "def _is_search_cancel",
+            "def _search_bound",
+            "class _LeaderSearchCancel",
+            "current.main_menu_at"
+          ],
+          "must_not_contain": []
+        }
+      ]
+    },
+    {
+      "relative": "modules/fleet_agent/live.py",
+      "mode": "copy",
+      "variants": [
+        {
+          "name": "live-pc03",
+          "payload": "payload/live.py",
+          "source_sha256": "a997a03d988cefa4cd021f41cf98fd5495f9538690cdcf81dba03467cf9a5bea",
+          "result_sha256": "6fec90184531239080c05e51b46cb2eaa93d74d30bffb634f2d1252b8bd01f4d",
+          "must_contain": [
+            "if cmd.type is CommandType.CANCEL_SEARCH and cmd.params.get(\"operation_id\"):",
+            "analyze_lobby_frame",
+            "def _incoming_observation",
+            "win32process",
+            "def _leader_go"
+          ],
+          "must_not_contain": [
+            "lobby_coords",
+            "single_cycle"
+          ]
+        }
+      ],
+      "refused": {
+        "0ece69547278aebd4a5852aef98d96e2dafec3fa7b7e0f64a959908e0c1cbb5a": "this is the other computer's live.py",
+        "9eac3519214963c5c74f3bc259c3357234fda8e2012e1f404325dc8e1a554f4d": "this is the other computer's prepared live.py"
+      }
+    }
+  ]
+}

@@ -54,7 +54,7 @@ def test_absence_of_the_rail_is_not_two_of_two():
         SHOTS / "05_invite_sent_confirmation.png",
         SHOTS / "03_player_found.png",
         SHOTS / "01_friends_sidebar.png",
-        Path(__file__).resolve().parents[1] / "data" / "logs" / "fleet" / "lobby_create" / "20261102T111602Z_WINGMAN_MAP_READY.png",
+        Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "lobby_coords" / "wingman_map_ready.png",
     ]
     for path in absent:
         assert path.is_file(), path.name

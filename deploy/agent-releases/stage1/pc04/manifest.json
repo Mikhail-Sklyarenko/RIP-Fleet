@@ -1,0 +1,47 @@
+{
+  "computer": "PC04",
+  "stage": 1,
+  "app": "C:\\CS2_Agent_PC04",
+  "marker": "PATCH_OK_PC04_ACCEPT",
+  "backup_prefix": "backup-pc04-accept-",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "modules/fleet_agent/service.py",
+      "mode": "copy",
+      "variants": [
+        {
+          "name": "service-ungated",
+          "payload": "payload/service-ungated.py",
+          "source_sha256": "fcc39d4f2e6bb253a1cafd629ee037162ef5cdbd6d147b4a09caa9ba2dcefb98",
+          "result_sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c",
+          "must_contain": [
+            "def _search_bound",
+            "class _LeaderSearchCancel"
+          ],
+          "must_not_contain": [
+            "def _is_search_cancel"
+          ]
+        },
+        {
+          "name": "service-ticket",
+          "payload": "payload/service-ticket.py",
+          "source_sha256": "7a58c1e7e9ffda397d919d183fb9940620c9c4398d0b9fe0553aae5a6a5ed681",
+          "result_sha256": "55b10abb4e62e330b3042c27f5e2d4135c4a57f62b865c955556e6dd943b5709",
+          "must_contain": [
+            "def _search_bound",
+            "class _LeaderSearchCancel",
+            "current.main_menu_at"
+          ],
+          "must_not_contain": [
+            "def _is_search_cancel"
+          ]
+        }
+      ],
+      "later": [
+        "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af",
+        "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+      ]
+    }
+  ]
+}

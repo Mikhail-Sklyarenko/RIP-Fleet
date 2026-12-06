@@ -2,6 +2,16 @@
   "app_version": "0.2.0-wingman-fleet",
   "files": [
     {
+      "bytes": 66090,
+      "path": "CLEANUP_UPDATE_MANIFEST.json",
+      "sha256": "1a09a583c08b73d390c00d435fc316581e06ae119761095019458f16e175fd35"
+    },
+    {
+      "bytes": 1369,
+      "path": "COMBAT_V22_MANIFEST.json",
+      "sha256": "a15b3a332c40aedc5f30bf83412e48ed45f1eb54f0ed0bcae0b30a88722cd444"
+    },
+    {
       "bytes": 127,
       "path": "Farm.bat",
       "sha256": "05ec0a2e78587b2cefeb8336bdd515f9d4cc38b1d58cb71bfc7919c31e2c9278"
@@ -10,6 +20,26 @@
       "bytes": 624,
       "path": "FarmPanel.bat",
       "sha256": "90779259987e6894dee4cc2153dbe61b2416d6222a43a27e183ab44551b93c95"
+    },
+    {
+      "bytes": 532,
+      "path": "MOVEMENT_FIX_MANIFEST.json",
+      "sha256": "af5a289f90498e5efd1b43e1cb01b51f6450683d7d0696eca8436254356ffe87"
+    },
+    {
+      "bytes": 624,
+      "path": "WINGMAN_GRENADE_BUY_MANIFEST.json",
+      "sha256": "bbbfea51e51004749c7f0c36eba23009627f62a2ec699631c971ce28e423f95b"
+    },
+    {
+      "bytes": 5256,
+      "path": "WINGMAN_OBSERVER_MANIFEST.json",
+      "sha256": "90661370a8d624b355d0cdbcbe16ce345d185f2b69d8a2ac878886cad6046584"
+    },
+    {
+      "bytes": 35483,
+      "path": "WINGMAN_UPDATE_MANIFEST.json",
+      "sha256": "f39c0bccae395c3bd0d4dbda3172fc3663de4e1810333f96daeba5a50d4590c4"
     },
     {
       "bytes": 897,
@@ -260,6 +290,536 @@
       "bytes": 20034,
       "path": "core/wingman_fleet/store.py",
       "sha256": "e69ffdb3481f6e738fe85111286ba2850b89c459215b9ecfe1e4e9e2afbfe0ae"
+    },
+    {
+      "bytes": 114,
+      "path": "data/import/maFiles/README.txt",
+      "sha256": "e5e5a3d7883767391b5b8de8726c6d0e8b793975330da73204cbcb685dfdd6d7"
+    },
+    {
+      "bytes": 717,
+      "path": "dataset_export/README.md",
+      "sha256": "c64720214348a6a42012ac48a781ef9cc0fc9a2409c80bd3c0bc9f941a2d505f"
+    },
+    {
+      "bytes": 775,
+      "path": "dataset_export/SORT_REPORT.json",
+      "sha256": "025aa66592569074e179dbc29ccc9988d7bf24ed8a2da41ccc42b082b68c044c"
+    },
+    {
+      "bytes": 713,
+      "path": "dataset_export/SORT_REPORT.md",
+      "sha256": "3e9aaafeca181009b78fdb6f636293b5a52338f25528d4f14b3b43c7abc9ace0"
+    },
+    {
+      "bytes": 112843,
+      "path": "dataset_export/exclude_train_stems.txt",
+      "sha256": "09c5eeae2a9bd8c9ce12d4855153df3bc7f0fdb578ef4b6e0c46aca5da262400"
+    },
+    {
+      "bytes": 5528,
+      "path": "deploy/agent-releases-v2/index.json",
+      "sha256": "1751aca9c073b4a0d729ca5135d624abead352d31aa4562c790627994c6c5f40"
+    },
+    {
+      "bytes": 10363,
+      "path": "deploy/agent-releases-v2/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 10363,
+      "path": "deploy/agent-releases-v2/stage1/pc01/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1161,
+      "path": "deploy/agent-releases-v2/stage1/pc01/manifest.json",
+      "sha256": "8cbdf5dc15dbbe9b18c2cce84b66a06bf64a4980e1d0bdce7456a48f9a5e2617"
+    },
+    {
+      "bytes": 61853,
+      "path": "deploy/agent-releases-v2/stage1/pc01/payload/coordinator.py",
+      "sha256": "4452bd0c3a5560b340813f23607b0c83fd26abc6a29a014549efc0f4e4ccc10e"
+    },
+    {
+      "bytes": 60967,
+      "path": "deploy/agent-releases-v2/stage1/pc01/payload/live.py",
+      "sha256": "2524bb6e00d85184ada4e22f3570ef20b4a4db2bde64d0543d2d72f7fdba1936"
+    },
+    {
+      "bytes": 23617,
+      "path": "deploy/agent-releases-v2/stage1/pc01/payload/models.py",
+      "sha256": "7d60d21d9fe6255e291022348befdef7dd89ffdd8719eacce8bd9e23b576e838"
+    },
+    {
+      "bytes": 10363,
+      "path": "deploy/agent-releases-v2/stage1/pc02/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1298,
+      "path": "deploy/agent-releases-v2/stage1/pc02/manifest.json",
+      "sha256": "2251d963e4fdc5eaae385b860ad313edbaeedd747cc30237e9bbc6d617f6849f"
+    },
+    {
+      "bytes": 53213,
+      "path": "deploy/agent-releases-v2/stage1/pc02/payload/live.py",
+      "sha256": "8659ac48c6889a3247bae4e9800e55fd77b91ada57d927e8d5d15fc80850d202"
+    },
+    {
+      "bytes": 21070,
+      "path": "deploy/agent-releases-v2/stage1/pc02/payload/models.py",
+      "sha256": "2b0b5a0d93e3f74482f82af7d1016823abafa0a26d25e4ec6f35a02c73651d02"
+    },
+    {
+      "bytes": 73586,
+      "path": "deploy/agent-releases-v2/stage1/pc02/payload/service.py",
+      "sha256": "627b60de7bb96027ccaa92ed7926ce5145914647b952f9ebd6beffb1efb0f1b6"
+    },
+    {
+      "bytes": 10363,
+      "path": "deploy/agent-releases-v2/stage1/pc03/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1293,
+      "path": "deploy/agent-releases-v2/stage1/pc03/manifest.json",
+      "sha256": "91da374299d65d0dcf8292770ce0daa987471ac3e214d7c7fd57f95717bc5281"
+    },
+    {
+      "bytes": 58806,
+      "path": "deploy/agent-releases-v2/stage1/pc03/payload/live.py",
+      "sha256": "c0126b8cc4e60508bdf0ee10c27a08a42a1db7a3e8a0ec7c5af94f35bb30b6bf"
+    },
+    {
+      "bytes": 23374,
+      "path": "deploy/agent-releases-v2/stage1/pc03/payload/models.py",
+      "sha256": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205"
+    },
+    {
+      "bytes": 72990,
+      "path": "deploy/agent-releases-v2/stage1/pc03/payload/service.py",
+      "sha256": "a8afd662062daad57da3616f6b088d1cf15d1a2b90111aaefeabc01be0fddb2c"
+    },
+    {
+      "bytes": 10363,
+      "path": "deploy/agent-releases-v2/stage1/pc04/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 1128,
+      "path": "deploy/agent-releases-v2/stage1/pc04/manifest.json",
+      "sha256": "dce658852e149d94ed293f333926a3f47d943e9be7f1bf6bdb6b2cef7d725552"
+    },
+    {
+      "bytes": 54351,
+      "path": "deploy/agent-releases-v2/stage1/pc04/payload/live.py",
+      "sha256": "0017fef10fad552e0dba08975a87e66d3a21973269f4432abbe5ae86fea544b6"
+    },
+    {
+      "bytes": 23374,
+      "path": "deploy/agent-releases-v2/stage1/pc04/payload/models.py",
+      "sha256": "6435891f091da9dad1c03e597eb49bff293409526e43bea480237026edaf4205"
+    },
+    {
+      "bytes": 73247,
+      "path": "deploy/agent-releases-v2/stage1/pc04/payload/service.py",
+      "sha256": "b4715cba927db3c9c3fe747ae16baa3c868fcb8db103afecb98d390bb6328492"
+    },
+    {
+      "bytes": 10363,
+      "path": "deploy/agent-releases-v2/stage2/pc02/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 961,
+      "path": "deploy/agent-releases-v2/stage2/pc02/manifest.json",
+      "sha256": "b454d448712a60c5d9aa2ab6c3d2c96fed427b85ae0c684c159a925ad4b21feb"
+    },
+    {
+      "bytes": 53364,
+      "path": "deploy/agent-releases-v2/stage2/pc02/payload/live.py",
+      "sha256": "a971d6d6631e8ea46c091551df25f5f199bafe45c066d69cbeb1cbd638fedc12"
+    },
+    {
+      "bytes": 74747,
+      "path": "deploy/agent-releases-v2/stage2/pc02/payload/service.py",
+      "sha256": "4ef35b2557bab10d3f40dd7e1ed901b589f39ac3a855981fa457e76913dedd78"
+    },
+    {
+      "bytes": 10363,
+      "path": "deploy/agent-releases-v2/stage2/pc03/install.py",
+      "sha256": "a736f3017384e30c17a4e6b61e323c129c68485c38065e39f49c879c063f6d78"
+    },
+    {
+      "bytes": 956,
+      "path": "deploy/agent-releases-v2/stage2/pc03/manifest.json",
+      "sha256": "eade175fdca1607d6f508e59794f737dc5c440f6243907a448434dbe4ce048b0"
+    },
+    {
+      "bytes": 58957,
+      "path": "deploy/agent-releases-v2/stage2/pc03/payload/live.py",
+      "sha256": "9d1c66e6259c72318dce6c4f37805c4b3492160f14d14ff7a9d7d60f2d4d7a8c"
+    },
+    {
+      "bytes": 74151,
+      "path": "deploy/agent-releases-v2/stage2/pc03/payload/service.py",
+      "sha256": "ee3fe111c630337df58906d09f7ab4abc75490f280bf9ce6b469605548b7292e"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage1/pc01/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 2387,
+      "path": "deploy/agent-releases/stage1/pc01/manifest.json",
+      "sha256": "5573c416a7121b13f055a19f7983e41c734d544df4cd8577e18eeb8351bc3873"
+    },
+    {
+      "bytes": 59449,
+      "path": "deploy/agent-releases/stage1/pc01/payload/coordinator.py",
+      "sha256": "4e1247986f4f66bc0b88e9a3885644a635238afee2d03266313883a1c03aec1e"
+    },
+    {
+      "bytes": 74569,
+      "path": "deploy/agent-releases/stage1/pc01/payload/service-ticket.py",
+      "sha256": "55b10abb4e62e330b3042c27f5e2d4135c4a57f62b865c955556e6dd943b5709"
+    },
+    {
+      "bytes": 74495,
+      "path": "deploy/agent-releases/stage1/pc01/payload/service-ungated.py",
+      "sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage1/pc02/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 3498,
+      "path": "deploy/agent-releases/stage1/pc02/manifest.json",
+      "sha256": "22199d8a26982cc933239356ab7b54604fee10d316bc80983ddd43e43049b83f"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage1/pc03/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 1502,
+      "path": "deploy/agent-releases/stage1/pc03/manifest.json",
+      "sha256": "653f98ca9ed25c8f80e47437333b213a0c0c8050ff82d81f3a6333ac1d3b7465"
+    },
+    {
+      "bytes": 74569,
+      "path": "deploy/agent-releases/stage1/pc03/payload/service-ticket.py",
+      "sha256": "55b10abb4e62e330b3042c27f5e2d4135c4a57f62b865c955556e6dd943b5709"
+    },
+    {
+      "bytes": 74495,
+      "path": "deploy/agent-releases/stage1/pc03/payload/service-ungated.py",
+      "sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage1/pc04/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 1502,
+      "path": "deploy/agent-releases/stage1/pc04/manifest.json",
+      "sha256": "398b5f23918155a528b061616f55b012bdb0a4712405e79dea39799fd8562b70"
+    },
+    {
+      "bytes": 74569,
+      "path": "deploy/agent-releases/stage1/pc04/payload/service-ticket.py",
+      "sha256": "55b10abb4e62e330b3042c27f5e2d4135c4a57f62b865c955556e6dd943b5709"
+    },
+    {
+      "bytes": 74495,
+      "path": "deploy/agent-releases/stage1/pc04/payload/service-ungated.py",
+      "sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage2/pc01/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 1941,
+      "path": "deploy/agent-releases/stage2/pc01/manifest.json",
+      "sha256": "7ae1ddb3529b7618e2b6b82751f75920154db0ee708cf757ab7e16a613c74c42"
+    },
+    {
+      "bytes": 61622,
+      "path": "deploy/agent-releases/stage2/pc01/payload/coordinator.py",
+      "sha256": "187461fc256cdffe5b65ce1d3b236121ae0876f1b0afc228e26b2888a80a9296"
+    },
+    {
+      "bytes": 75730,
+      "path": "deploy/agent-releases/stage2/pc01/payload/service-ticket.py",
+      "sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+    },
+    {
+      "bytes": 75656,
+      "path": "deploy/agent-releases/stage2/pc01/payload/service-ungated.py",
+      "sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage2/pc02/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 6040,
+      "path": "deploy/agent-releases/stage2/pc02/manifest.json",
+      "sha256": "c0761e430613d68bd9e0d43167126ebe82bd64b3881fd8a31141a4b35a72a8d3"
+    },
+    {
+      "bytes": 52871,
+      "path": "deploy/agent-releases/stage2/pc02/payload/live.py",
+      "sha256": "9eac3519214963c5c74f3bc259c3357234fda8e2012e1f404325dc8e1a554f4d"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage2/pc03/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 2347,
+      "path": "deploy/agent-releases/stage2/pc03/manifest.json",
+      "sha256": "96d7a3a8715485cf215aaa602f9317c473890617486fe34f6026b5d02e02a6d8"
+    },
+    {
+      "bytes": 58464,
+      "path": "deploy/agent-releases/stage2/pc03/payload/live.py",
+      "sha256": "6fec90184531239080c05e51b46cb2eaa93d74d30bffb634f2d1252b8bd01f4d"
+    },
+    {
+      "bytes": 75730,
+      "path": "deploy/agent-releases/stage2/pc03/payload/service-ticket.py",
+      "sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+    },
+    {
+      "bytes": 75656,
+      "path": "deploy/agent-releases/stage2/pc03/payload/service-ungated.py",
+      "sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af"
+    },
+    {
+      "bytes": 12569,
+      "path": "deploy/agent-releases/stage2/pc04/install.py",
+      "sha256": "e620dc639b7d7427140c526ac5b425a1a00c1e3f2d49781fd3b8847d7ad24b45"
+    },
+    {
+      "bytes": 1319,
+      "path": "deploy/agent-releases/stage2/pc04/manifest.json",
+      "sha256": "381c9ca5bd5b3177fe892fdd85c1855ecff428fb84a159e595d193e23672325a"
+    },
+    {
+      "bytes": 75730,
+      "path": "deploy/agent-releases/stage2/pc04/payload/service-ticket.py",
+      "sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+    },
+    {
+      "bytes": 75656,
+      "path": "deploy/agent-releases/stage2/pc04/payload/service-ungated.py",
+      "sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af"
+    },
+    {
+      "bytes": 12404,
+      "path": "deploy/leader-search-agents.patch",
+      "sha256": "21deaf6c0becc617f623655b7757d1884f5eae86cbed9553cd1558aa123600e3"
+    },
+    {
+      "bytes": 10587,
+      "path": "deploy/pc02_accept_cursor_test.py",
+      "sha256": "224f696c9f3a2491afb286b4eb7f907d1b76cd1887d50c2ebb56a8999a886032"
+    },
+    {
+      "bytes": 60442,
+      "path": "deploy/search-stop-agents/pc01/baseline/coord_prev.py",
+      "sha256": "6bf1a6a33066830803ebf9c9f3b2a20de6a73ea8dead7e0cc437d5cb0b0497d5"
+    },
+    {
+      "bytes": 74495,
+      "path": "deploy/search-stop-agents/pc01/baseline/service_accept.py",
+      "sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c"
+    },
+    {
+      "bytes": 74206,
+      "path": "deploy/search-stop-agents/pc01/baseline/service_ticket.py",
+      "sha256": "7a58c1e7e9ffda397d919d183fb9940620c9c4398d0b9fe0553aae5a6a5ed681"
+    },
+    {
+      "bytes": 8552,
+      "path": "deploy/search-stop-agents/pc01/install.py",
+      "sha256": "66bb548a31d90efec7648cc36c36614a4bbf373d678f682cdeb8323ed635a1ab"
+    },
+    {
+      "bytes": 16614,
+      "path": "deploy/search-stop-agents/pc01/manifest.json",
+      "sha256": "c577236a510f173be2a15f084b33368b08b078c7510aa06ab26bd653e86f2d2a"
+    },
+    {
+      "bytes": 61622,
+      "path": "deploy/search-stop-agents/pc01/payload/coordinator.py",
+      "sha256": "187461fc256cdffe5b65ce1d3b236121ae0876f1b0afc228e26b2888a80a9296"
+    },
+    {
+      "bytes": 75656,
+      "path": "deploy/search-stop-agents/pc01/payload/service-accept.py",
+      "sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af"
+    },
+    {
+      "bytes": 75730,
+      "path": "deploy/search-stop-agents/pc01/payload/service-ticket.py",
+      "sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+    },
+    {
+      "bytes": 52720,
+      "path": "deploy/search-stop-agents/pc02/baseline/live_pc02.py",
+      "sha256": "0ece69547278aebd4a5852aef98d96e2dafec3fa7b7e0f64a959908e0c1cbb5a"
+    },
+    {
+      "bytes": 60323,
+      "path": "deploy/search-stop-agents/pc02/baseline/live_prev.py",
+      "sha256": "04d694d9e507a478ec8d711cc668ab62f15d5187dde2edee559bdd9e3ed17acd"
+    },
+    {
+      "bytes": 74495,
+      "path": "deploy/search-stop-agents/pc02/baseline/service_accept.py",
+      "sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c"
+    },
+    {
+      "bytes": 74206,
+      "path": "deploy/search-stop-agents/pc02/baseline/service_ticket.py",
+      "sha256": "7a58c1e7e9ffda397d919d183fb9940620c9c4398d0b9fe0553aae5a6a5ed681"
+    },
+    {
+      "bytes": 8533,
+      "path": "deploy/search-stop-agents/pc02/install.py",
+      "sha256": "ebf89423e2c0a71d43d29241589fb94c7360c96c0f31fbd868dd89409ae04c13"
+    },
+    {
+      "bytes": 23732,
+      "path": "deploy/search-stop-agents/pc02/manifest.json",
+      "sha256": "84de91afc2cbdc2e0164c59d5fdd625dbe83f403194db769c2d9cc013c8a4cac"
+    },
+    {
+      "bytes": 52871,
+      "path": "deploy/search-stop-agents/pc02/payload/live-pc02-timer.py",
+      "sha256": "9eac3519214963c5c74f3bc259c3357234fda8e2012e1f404325dc8e1a554f4d"
+    },
+    {
+      "bytes": 60474,
+      "path": "deploy/search-stop-agents/pc02/payload/live-prev.py",
+      "sha256": "fc004c7a7e822a4c4f398e8739f65ec28968fd45fe41ef5297066d206cc1b028"
+    },
+    {
+      "bytes": 75656,
+      "path": "deploy/search-stop-agents/pc02/payload/service-accept.py",
+      "sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af"
+    },
+    {
+      "bytes": 75730,
+      "path": "deploy/search-stop-agents/pc02/payload/service-ticket.py",
+      "sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+    },
+    {
+      "bytes": 58313,
+      "path": "deploy/search-stop-agents/pc03/baseline/live_pc03.py",
+      "sha256": "a997a03d988cefa4cd021f41cf98fd5495f9538690cdcf81dba03467cf9a5bea"
+    },
+    {
+      "bytes": 60323,
+      "path": "deploy/search-stop-agents/pc03/baseline/live_prev.py",
+      "sha256": "04d694d9e507a478ec8d711cc668ab62f15d5187dde2edee559bdd9e3ed17acd"
+    },
+    {
+      "bytes": 74495,
+      "path": "deploy/search-stop-agents/pc03/baseline/service_accept.py",
+      "sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c"
+    },
+    {
+      "bytes": 74206,
+      "path": "deploy/search-stop-agents/pc03/baseline/service_ticket.py",
+      "sha256": "7a58c1e7e9ffda397d919d183fb9940620c9c4398d0b9fe0553aae5a6a5ed681"
+    },
+    {
+      "bytes": 8529,
+      "path": "deploy/search-stop-agents/pc03/install.py",
+      "sha256": "58d18df9e510e49c81121fd1116781180dbf1d633dd6b3542b0e0408780a2098"
+    },
+    {
+      "bytes": 23963,
+      "path": "deploy/search-stop-agents/pc03/manifest.json",
+      "sha256": "311fb7057b215cac738e28e90f0bffe56bf1eed57c192896705de0dda15d3ace"
+    },
+    {
+      "bytes": 58464,
+      "path": "deploy/search-stop-agents/pc03/payload/live-pc03-timer.py",
+      "sha256": "6fec90184531239080c05e51b46cb2eaa93d74d30bffb634f2d1252b8bd01f4d"
+    },
+    {
+      "bytes": 60474,
+      "path": "deploy/search-stop-agents/pc03/payload/live-prev.py",
+      "sha256": "fc004c7a7e822a4c4f398e8739f65ec28968fd45fe41ef5297066d206cc1b028"
+    },
+    {
+      "bytes": 75656,
+      "path": "deploy/search-stop-agents/pc03/payload/service-accept.py",
+      "sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af"
+    },
+    {
+      "bytes": 75730,
+      "path": "deploy/search-stop-agents/pc03/payload/service-ticket.py",
+      "sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+    },
+    {
+      "bytes": 74495,
+      "path": "deploy/search-stop-agents/pc04/baseline/service_accept.py",
+      "sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c"
+    },
+    {
+      "bytes": 74206,
+      "path": "deploy/search-stop-agents/pc04/baseline/service_ticket.py",
+      "sha256": "7a58c1e7e9ffda397d919d183fb9940620c9c4398d0b9fe0553aae5a6a5ed681"
+    },
+    {
+      "bytes": 8529,
+      "path": "deploy/search-stop-agents/pc04/install.py",
+      "sha256": "0c45ea972d7671b8d0c43a3b247b825c5b5ecd069397ba2d8efac4112f5f772e"
+    },
+    {
+      "bytes": 12819,
+      "path": "deploy/search-stop-agents/pc04/manifest.json",
+      "sha256": "bfb5366c13f7709d618142f2f5e73c4e67cdd3943eb8903c513ad30614bb6e87"
+    },
+    {
+      "bytes": 75656,
+      "path": "deploy/search-stop-agents/pc04/payload/service-accept.py",
+      "sha256": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af"
+    },
+    {
+      "bytes": 75730,
+      "path": "deploy/search-stop-agents/pc04/payload/service-ticket.py",
+      "sha256": "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+    },
+    {
+      "bytes": 5320,
+      "path": "deploy/update_match_confirm.py",
+      "sha256": "745dfbe859951cf7022d497620bbb154d0ffc8c68a8a4108cf32e3f68980089b"
+    },
+    {
+      "bytes": 2333,
+      "path": "deploy/update_wingman_maps.py",
+      "sha256": "23e884c47e6544f1120df21e1c111654435c24f2a8487620b9cc7b3571b9d413"
+    },
+    {
+      "bytes": 707,
+      "path": "deploy/wingman-maps-4x2.patch",
+      "sha256": "7ab667df39b8da823d79a2e81ec4c0e13390ac2d1e7c81ae7891be636f8dfae0"
     },
     {
       "bytes": 1612,
@@ -617,6 +1177,16 @@
       "sha256": "92a6c5d7c071155fdb0e1461f18fc0cc6f87d5e9656adf87bf5298b36f685253"
     },
     {
+      "bytes": 6582,
+      "path": "docs/fleet/LIVE_INVITE_AGENT_TEST.md",
+      "sha256": "ee47cffc5b23ffa27515ac0cd047eadd0b372c993afdfb07e0e537487ab85c08"
+    },
+    {
+      "bytes": 8198,
+      "path": "docs/fleet/LIVE_INVITE_SENSOR_VALIDATION.md",
+      "sha256": "a0fa7dd5ca28905ff5ac7922dad7b5e149bdfbdbb553f6f7e101102f9a349a09"
+    },
+    {
       "bytes": 7858,
       "path": "docs/fleet/LOBBY_OBSERVABILITY.md",
       "sha256": "41077dcf4028dc717d8150333a3a758933fd58ef8e5cf018b519e258f7024d0f"
@@ -642,6 +1212,36 @@
       "sha256": "91b04ff0b40041db237e395a59ecc44e8c6b4b6aaa6b539551a911b2b713131f"
     },
     {
+      "bytes": 2245,
+      "path": "docs/fleet/phase-01/BASELINE.md",
+      "sha256": "9bebb774a2ede0d0dfebef460715d35b679852763a198819ae86421513de395a"
+    },
+    {
+      "bytes": 13282,
+      "path": "docs/fleet/phase-01/FINDINGS.md",
+      "sha256": "4b09d868360198002cbb45f39af17e5bf7d1fbbe7e4f90be5e15d7ebadf7e59c"
+    },
+    {
+      "bytes": 7329,
+      "path": "docs/fleet/phase-01/NEXT_PHASE.md",
+      "sha256": "76c0e0e8f7a6eff8e4bc282ecd226ecf79d1b4300272d754cf80961e39dc3be2"
+    },
+    {
+      "bytes": 8596,
+      "path": "docs/fleet/phase-01/TEST_REPORT.md",
+      "sha256": "396de15f7d2ad67e19009a6b24cd50c817c6f8b69a177b10489a1f431c87db9e"
+    },
+    {
+      "bytes": 7169,
+      "path": "docs/fleet/phase-02/ACCEPTANCE_02_6.md",
+      "sha256": "5b182b1ac1983bd7b9c56509873240f46e283a507ab789a2f03e8a0a55d4a951"
+    },
+    {
+      "bytes": 4625,
+      "path": "docs/fleet/phase-02/ACCEPTANCE_02_8.md",
+      "sha256": "9a7bf960afe1434f5cf704964571d2a9b8f1f03e86a91ecb65f0eba6d9957cc2"
+    },
+    {
       "bytes": 4702,
       "path": "docs/fleet/phase-02/ARCHITECTURE.md",
       "sha256": "831bdd15de45e6cb55645dd15a7a3352aae6559eaf7e32c364b72d146e1ae836"
@@ -652,9 +1252,59 @@
       "sha256": "8922f29edecb37cab6e572f90954264200098e1a373492468af9fa6c7e98f9c2"
     },
     {
+      "bytes": 4242,
+      "path": "docs/fleet/phase-02/E2E_02_6.md",
+      "sha256": "23bebd59ab22699a3538daaa171f55b4bc72e9d0fdcf9d7b77b64ba479802f0c"
+    },
+    {
+      "bytes": 2812,
+      "path": "docs/fleet/phase-02/FINAL_CATALOG_ACCEPTANCE.md",
+      "sha256": "64272e8a9809d1df677cdb13c9289ab8ddc5c802d78aa404cf592f78d370fa24"
+    },
+    {
+      "bytes": 5421,
+      "path": "docs/fleet/phase-02/FINAL_IDENTITY_INTEGRITY.md",
+      "sha256": "e463c6c97d37b8229e1a4de63236f86ea473e698ce6a2a1b9ca8f2ac7b0ad3eb"
+    },
+    {
+      "bytes": 1998,
+      "path": "docs/fleet/phase-02/FINAL_PHASE02_REPORT.md",
+      "sha256": "57ae9234d43ebe5d54fa342f3506fff14ed4982ac9e82424e019742b13bf3f4a"
+    },
+    {
+      "bytes": 8842,
+      "path": "docs/fleet/phase-02/FINDINGS_02_6.md",
+      "sha256": "9a1b4a3142ce693d5246f7f5e45842e6cab99c9ad84d49a94f2c3c6dfefd4c91"
+    },
+    {
+      "bytes": 4279,
+      "path": "docs/fleet/phase-02/FINDINGS_02_7.md",
+      "sha256": "df201924c204248089a60b16b0a86df95b8c6881cdcb2a64c9cdeece5377e32a"
+    },
+    {
+      "bytes": 3104,
+      "path": "docs/fleet/phase-02/FINDINGS_02_8.md",
+      "sha256": "d0f37d55ad32bc8eb95b3156acf9dbaec788b9de09956bc03d59b113f3b10bfa"
+    },
+    {
+      "bytes": 2200,
+      "path": "docs/fleet/phase-02/FOUR_PC_TEST_RUNBOOK.md",
+      "sha256": "7b8c96ae0ce9dc5a6b46cba09c5c93288918225f7a63de636ee120f7eb572419"
+    },
+    {
       "bytes": 6336,
       "path": "docs/fleet/phase-02/MESSAGE_FENCING.md",
       "sha256": "244bc2c5394868e1b3b02964ff1d7acf3cc3f5c22f7fc487e586f422ef379e7a"
+    },
+    {
+      "bytes": 2077,
+      "path": "docs/fleet/phase-02/MIGRATION.md",
+      "sha256": "61b005959facac5d933f6bb1ce7ae01cb2c20021ed94c5f6e957737f9f839112"
+    },
+    {
+      "bytes": 1075,
+      "path": "docs/fleet/phase-02/NEXT_PHASE.md",
+      "sha256": "60cd43aa01ad0bee9be78e2edc59e394893fa8e70da96eadd6ae6af6747cff8d"
     },
     {
       "bytes": 6206,
@@ -667,9 +1317,34 @@
       "sha256": "c42c5f57315093f0a880192ec3979e4b92518f8d7c722f2d05f0b6ebc54d8356"
     },
     {
+      "bytes": 1510,
+      "path": "docs/fleet/phase-02/SECURE_LAN_ACCEPTANCE.md",
+      "sha256": "8864136df10ca92d84bf3a52a1c0cf408af0bede663814aaf6104a1fda499176"
+    },
+    {
       "bytes": 3834,
       "path": "docs/fleet/phase-02/SECURITY.md",
       "sha256": "3fe442d5bb54181c810660f66248d4c27fc0769bfebf6bc31031c28de0ce77ed"
+    },
+    {
+      "bytes": 6319,
+      "path": "docs/fleet/phase-02/TEST_REPORT.md",
+      "sha256": "01a5c80fadbf6881fdb4297a1abf1869f3668d0f232fb6d9e0c0ff6d1b11ea67"
+    },
+    {
+      "bytes": 2697,
+      "path": "docs/fleet/phase-02/WINDOWS_DEPLOYMENT.md",
+      "sha256": "f888e099d6f9f4e479ec09f74eba9fd2a70193a33268cfc29f08719835199c03"
+    },
+    {
+      "bytes": 3038,
+      "path": "docs/fleet/phase-02/WINDOWS_UI_ACCEPTANCE.md",
+      "sha256": "7e568efc974bb113522331ac4069cadfc662a3a00021d4555c331f67969b1c9a"
+    },
+    {
+      "bytes": 55,
+      "path": "docs/fleet/phase-02/evidence/display.json",
+      "sha256": "54d8e9ec601625e6634f01ec386b5a4d3c895759e0b8fd25e429c467dc5f91d5"
     },
     {
       "bytes": 43512,
@@ -710,6 +1385,61 @@
       "bytes": 938,
       "path": "docs/reference/UTILS.md",
       "sha256": "9dffac4dd945683a3acef0f884ddca18534366006ef5b64bd5a4698416527985"
+    },
+    {
+      "bytes": 6641,
+      "path": "dust2-expanded-audit.json",
+      "sha256": "d99fb992dad70f529026ad776add99626fd5e3146a747776a4b8a5ede5d5c83c"
+    },
+    {
+      "bytes": 4222,
+      "path": "expanded-manifest.json",
+      "sha256": "b81ad04757222205e5239baf4fdcf506fbfcc9371eb76fc8929d9cca9eafcc45"
+    },
+    {
+      "bytes": 6032,
+      "path": "farm-dm3-manifest.json",
+      "sha256": "4523f8b0c2b75060d8ff104fbaca64266b57c7554c33666e7a0fcd28a549ad88"
+    },
+    {
+      "bytes": 1750,
+      "path": "invite_reference/README_RU.txt",
+      "sha256": "98e7620a37b7efa6d910ec5f9f1b0a86bc7cca03e4f42d3b76a9ed8c208061b6"
+    },
+    {
+      "bytes": 1065,
+      "path": "invite_reference/invite_points.json",
+      "sha256": "10842046ed4f23928057d2a6b349e9f89ed8f047e685e5cfef4881d9136584de"
+    },
+    {
+      "bytes": 1154704,
+      "path": "invite_reference/screenshots/01_friends_sidebar.png",
+      "sha256": "0bfaad3f2282bec3e4047018e57f31db2927fd7b871c57562be10d7e88fc539d"
+    },
+    {
+      "bytes": 938132,
+      "path": "invite_reference/screenshots/02_find_by_friend_code_empty.png",
+      "sha256": "3eb97d137bdc4b68f91d39f412409001c7f21cc410466c74ebad16bdb227a20a"
+    },
+    {
+      "bytes": 923394,
+      "path": "invite_reference/screenshots/03_player_found.png",
+      "sha256": "58b837e671e4ba019957eec2831840c5085cf36a3328215a49da6089b8bfc447"
+    },
+    {
+      "bytes": 932229,
+      "path": "invite_reference/screenshots/04_player_popup_invite.png",
+      "sha256": "c24e7d59b752d0936d2909d7170996761553b44107a5d9fd78970eee244f3bdc"
+    },
+    {
+      "bytes": 917349,
+      "path": "invite_reference/screenshots/05_invite_sent_confirmation.png",
+      "sha256": "2347dae5d7674dc6da1af7e7b36ab3763e2ffdb44a89e4abbd433f621317e601"
+    },
+    {
+      "bytes": 1177052,
+      "path": "invite_reference/screenshots/06_invite_received_pc01.png",
+      "sha256": "4d67d08dd7dc48ffefb08be1209fb409a41290e04f236028d1e4fef4450fb4f7"
     },
     {
       "bytes": 1193,
@@ -1425,6 +2155,21 @@
       "bytes": 3701,
       "path": "modules/wingman/visual.py",
       "sha256": "01e604e6eeb5b95f4b901fd2515c1380abba243c3685d6c05890c1f436eb65cc"
+    },
+    {
+      "bytes": 1318,
+      "path": "navigation-dm2-findings.json",
+      "sha256": "a499de7b22413b1889543cf0a2ef9e9f04dcb409af40ce48b6d6651af0ee34ae"
+    },
+    {
+      "bytes": 4880,
+      "path": "navigation-dm2-manifest.json",
+      "sha256": "2de14310d54d706025862a3a969b92612bbccaa5ebb9d0c43649f4a7914c26dd"
+    },
+    {
+      "bytes": 2924,
+      "path": "navigation-studio-manifest.json",
+      "sha256": "66d13b4970887e986728fb4c052b94e72ff638676363cf97178f5e7ffd3f96ec"
     },
     {
       "bytes": 170,
@@ -4637,6 +5382,21 @@
       "sha256": "7cc4f7f7ad163d1a8176f3fc868b0ea588f782d449112b1cb5faa8e4fa7c66cb"
     },
     {
+      "bytes": 838,
+      "path": "scripts/pc02/Enroll-PC02.ps1",
+      "sha256": "64a98fd88492d922177d7adb3e6e1f24fb91655089a1ce5de7e30dec3374578b"
+    },
+    {
+      "bytes": 2242,
+      "path": "scripts/pc02/Install-EnrollHotfix.ps1",
+      "sha256": "25c1afac5e294947da7be36c499ffe57cdc4a08cc21cef7a32dfc60cd3f17af1"
+    },
+    {
+      "bytes": 1610,
+      "path": "scripts/pc02/Rollback-EnrollHotfix.ps1",
+      "sha256": "e651b86a70a5758ddf9a38ed96fb1380719eda0882b9542329d8335048689f2d"
+    },
+    {
       "bytes": 3963,
       "path": "scripts/promote_weights.py",
       "sha256": "40e1169fa7f2c5490093a532702f35376b89fc0a888289cf8b497dc9a3524192"
@@ -4687,6 +5447,21 @@
       "sha256": "863e85efb2fa6a88d8a153730b3b77c02b0b3f20ad8a68999d4d425d68c0716a"
     },
     {
+      "bytes": 585589,
+      "path": "tests/fixtures/ai_pc/1280x720/main_menu_play.png",
+      "sha256": "3edaac27b7915b4bc4c5848e6980d5578d81dc9826ff5293f87756a599d40c72"
+    },
+    {
+      "bytes": 948527,
+      "path": "tests/fixtures/ai_pc/1280x720/main_menu_play_dm.png",
+      "sha256": "9601467952d72bcc77ed8209da1b6fcf92e56999e328d35d182a32ec9820262f"
+    },
+    {
+      "bytes": 575904,
+      "path": "tests/fixtures/ai_pc/1280x720/play_dm.png",
+      "sha256": "25daeb0692b90c52c6e020af477bddd6ce3d61180970dbc586d16df759838d5e"
+    },
+    {
       "bytes": 166580,
       "path": "tests/fixtures/ai_pc/1280x720/spawn_invuln_ru_2026-06.png",
       "sha256": "c6becc9140b6720e226330c343272c5ea016d130ebb4e3d00ae7a63e20a557f7"
@@ -4702,6 +5477,16 @@
       "sha256": "58904deecb6780519baa410e1b5e9c79906273eda96323244ffffaabdd796b36"
     },
     {
+      "bytes": 37151,
+      "path": "tests/fixtures/armoryfarm/z3l9272eg3/steps.jsonl",
+      "sha256": "35cbe09136282077de8fa91c87086cbc54adcae036a0c67143b84953ef7b47d7"
+    },
+    {
+      "bytes": 942,
+      "path": "tests/fixtures/armoryfarm/z3l9272eg3/wait_main_menu_launch_timeout.png",
+      "sha256": "4c10e5d7d92d655df40a1f891774881fb815c0f45e7e5232fd670f8f62a82def"
+    },
+    {
       "bytes": 412,
       "path": "tests/fixtures/console_diag/experiment_154026.txt",
       "sha256": "814ef4ca25599a245465f1f546f525006a20678a578c2b9f53cd31063a52a379"
@@ -4715,6 +5500,31 @@
       "bytes": 170856,
       "path": "tests/fixtures/csgobot_map/dust2_ingame.png",
       "sha256": "97cfcff751ef51631ed933b73f8ccc978170b9af68ab3f697b3bd72e6a697d94"
+    },
+    {
+      "bytes": 354062,
+      "path": "tests/fixtures/csgobot_map/dust2_ready.png",
+      "sha256": "d68a6c0859657ec9809ec16cb1842a5ccb8af7c16ddae52be7a1e192a7b24bd3"
+    },
+    {
+      "bytes": 451652,
+      "path": "tests/fixtures/csgobot_map/dust2_tab.png",
+      "sha256": "fcada45c8e217857a364b4a235504beb9f57b4db54e774180553ccc8ddbbb24d"
+    },
+    {
+      "bytes": 431291,
+      "path": "tests/fixtures/csgobot_map/inferno_tab.png",
+      "sha256": "a2b08b78e36558aa1f522a1dd57a92f345f3d7ba3427bef024b8d3036c71d958"
+    },
+    {
+      "bytes": 344110,
+      "path": "tests/fixtures/csgobot_map/mirage_ready.png",
+      "sha256": "b6593fd4ad2f43631fcebf1098ba175efd627ecfcd113e9e34e8157ac123ddb6"
+    },
+    {
+      "bytes": 328544,
+      "path": "tests/fixtures/csgobot_map/mirage_tab.png",
+      "sha256": "176f27e46bfac7b55be78697356703bec5392a038194c4f0c79662701911b38d"
     },
     {
       "bytes": 281763,
@@ -4800,6 +5610,41 @@
       "bytes": 145,
       "path": "tests/fixtures/lan_server/pc02_status.txt",
       "sha256": "406bbb39ac076cc0c0837cc3c20fd51b1a9ba799169ad84adf7a73f9a725b984"
+    },
+    {
+      "bytes": 251825,
+      "path": "tests/fixtures/lobby_coords/main_menu_unselected.png",
+      "sha256": "478a6a564a6f41516c37f1542446864a00e3e617ad898d030708af4a72eb7226"
+    },
+    {
+      "bytes": 1010716,
+      "path": "tests/fixtures/lobby_coords/play_page_deathmatch_real.png",
+      "sha256": "1033ae0c4fd4e40a0599b040ddb2d463cdc5ef4bb45b4de36827f3029e436313"
+    },
+    {
+      "bytes": 699015,
+      "path": "tests/fixtures/lobby_coords/wingman_grid_inferno_only_real.png",
+      "sha256": "88c19eb73c1f3337a10973f0b705076301db9d05a34da1d61b067ac5cba73ce7"
+    },
+    {
+      "bytes": 674207,
+      "path": "tests/fixtures/lobby_coords/wingman_grid_real.png",
+      "sha256": "6e83d9bac7446a50190405dad26173603eb3f52b47d5ecaa2b4a461019c5fb2e"
+    },
+    {
+      "bytes": 977988,
+      "path": "tests/fixtures/lobby_coords/wingman_hover_ambiguous_real.png",
+      "sha256": "624ab275dc8d81334c1ec6a54de754cbf6ca0be37e1c86f8d35f85a74e5efc21"
+    },
+    {
+      "bytes": 1015090,
+      "path": "tests/fixtures/lobby_coords/wingman_inferno_real.png",
+      "sha256": "5ae53189377d8c45fec3170b3c21189d09093acb8076b3567933ead1f83ac897"
+    },
+    {
+      "bytes": 1062859,
+      "path": "tests/fixtures/lobby_coords/wingman_map_ready.png",
+      "sha256": "50199c2106b14b9c8beac3b22b7634e67e28c9e6bad3960196bb49dd09987a1d"
     },
     {
       "bytes": 70651,
@@ -5140,6 +5985,21 @@
       "bytes": 298,
       "path": "tests/fixtures/sample_mafile.json",
       "sha256": "05002406bdde34dbae8226d16382332e3d9fc424fef4b9904c05fc7a4fb1cdcd"
+    },
+    {
+      "bytes": 188273,
+      "path": "tests/fixtures/search_timer/before.jpg",
+      "sha256": "79f7263f3ae7a5e2bbe2f385263c5d368e6eed24fb7476aeb6af1d2341603e59"
+    },
+    {
+      "bytes": 127713,
+      "path": "tests/fixtures/search_timer/timer-00-02.jpg",
+      "sha256": "224eb925b00d4f4875eea06bc14d66170a707649ba3db9344c045d6d90f16a2c"
+    },
+    {
+      "bytes": 126048,
+      "path": "tests/fixtures/search_timer/timer-00-05.jpg",
+      "sha256": "7b4ce614c80995a13377a65537986bfafa02a66a8e75287a7162a51562c79a85"
     },
     {
       "bytes": 266092,
@@ -5512,6 +6372,11 @@
       "sha256": "0dd356845d49652299db5675ee9475dd0d1018de63643d232a1c378024039ce5"
     },
     {
+      "bytes": 351865,
+      "path": "tests/fixtures/wingman_fleet/match_ready_real.png",
+      "sha256": "3cb9daee6bdccb4e179e07555c22a9ed37bdedf8762851eb1156407dddc84f09"
+    },
+    {
       "bytes": 4830,
       "path": "tests/fixtures/wingman_fleet/play_wingman.png",
       "sha256": "0bb54d0b24c408a252467f42de985f7ff9e37bbc1dff49b28861ddb77e7ebf03"
@@ -5877,9 +6742,9 @@
       "sha256": "2a9aee8998b8378ab51ce1e0e92455bb8c7e50a8e50f2a308b455b50cd43b42f"
     },
     {
-      "bytes": 5882,
+      "bytes": 5860,
       "path": "tests/test_fleet_incoming_invite.py",
-      "sha256": "7ae1e96c1c3b435e34216be8547eb6d194d1dd8314ca624d2cd346a9721f5781"
+      "sha256": "fc390e51b5546d3aac190eee2631f3cb8cd4206a0da12c24002e1d0bb995b6d3"
     },
     {
       "bytes": 4456,
@@ -5927,9 +6792,9 @@
       "sha256": "719ecaffb1bfe1aa5be3ef1a4e8acadb5737c9bd523ea27e69ce006a947a5d47"
     },
     {
-      "bytes": 44005,
+      "bytes": 43899,
       "path": "tests/test_fleet_lobby_coords.py",
-      "sha256": "4c2c8fc956ba7d9512cf5b7b7a43028c5f46228deafbd79ac38df70a323af3bc"
+      "sha256": "83ec726f42ceee678c3723ce76ae0761f841602ee6b9b56aff8012bd3e474802"
     },
     {
       "bytes": 13087,
@@ -5957,9 +6822,9 @@
       "sha256": "643a10262c32f78879710871403b2265a5a20bb710a47c884a9d6b980091bbce"
     },
     {
-      "bytes": 10218,
+      "bytes": 10196,
       "path": "tests/test_fleet_lobby_party.py",
-      "sha256": "dc83689b0fd3e1679bac33f407181e58dad63f638222d3b91222fd864b2a288e"
+      "sha256": "dbc7b764909e0abac9675ef75d301c9e1d1507f9c590f726c8818d42cafcbcf9"
     },
     {
       "bytes": 16701,
@@ -6364,7 +7229,7 @@
     {
       "bytes": 21603,
       "path": "tests/test_wingman_fleet_observe.py",
-      "sha256": "2958482bd343d6493ab4c78fa700407e8fdf9b6030c83b1f92da0346dbffccc9"
+      "sha256": "cafa7d9f40797e0225ceaa4356a4e31be0947f27cdc49e99e2ebf7e9bd729217"
     },
     {
       "bytes": 11228,
@@ -7567,6 +8432,76 @@
       "sha256": "e4e0ce35945a04b79da0eb51dede62e65e8d5fb9694b11eb87452b344993e623"
     },
     {
+      "bytes": 12119,
+      "path": "vendor/csgobot/yolov7/tools/YOLOv7-Dynamic-Batch-ONNXRUNTIME.ipynb",
+      "sha256": "aa302a00c1392027385482dcc586865466baadd9a92bd5c6110d4682e737a955"
+    },
+    {
+      "bytes": 17357,
+      "path": "vendor/csgobot/yolov7/tools/YOLOv7-Dynamic-Batch-TENSORRT.ipynb",
+      "sha256": "0addb159486b5a823ce0228ca2343fb23def66e82d4d5eff822fc7ef6e456f70"
+    },
+    {
+      "bytes": 7048,
+      "path": "vendor/csgobot/yolov7/tools/YOLOv7CoreML.ipynb",
+      "sha256": "4f441919ac90c06714d53064464ec3ec1eb45725232eb10b6404b07944e20295"
+    },
+    {
+      "bytes": 10924,
+      "path": "vendor/csgobot/yolov7/tools/YOLOv7onnx.ipynb",
+      "sha256": "7f53a40634b198f78ff24a82162f351d35e1e9b30e5bec1b817a759808e732f5"
+    },
+    {
+      "bytes": 13080,
+      "path": "vendor/csgobot/yolov7/tools/YOLOv7trt.ipynb",
+      "sha256": "1e3ed93d5ea0c42ba46fd7b69e0b58cfb978efe44fd4462e51ea00eb35d637bc"
+    },
+    {
+      "bytes": 14385,
+      "path": "vendor/csgobot/yolov7/tools/compare_YOLOv7_vs_YOLOv5m6.ipynb",
+      "sha256": "0230d7e2e951651f97e0acbde2e549deb20a18d5847a7f2789c0a6978f113c8e"
+    },
+    {
+      "bytes": 14399,
+      "path": "vendor/csgobot/yolov7/tools/compare_YOLOv7_vs_YOLOv5m6_half.ipynb",
+      "sha256": "b4ff7dc0682554dee1bd7a0ba961ce7b168ff545263ad5a7fb1d1c6bee06b9f3"
+    },
+    {
+      "bytes": 14385,
+      "path": "vendor/csgobot/yolov7/tools/compare_YOLOv7_vs_YOLOv5s6.ipynb",
+      "sha256": "1f2726a4f157222ee741871a88559c8990ba124eeeed58a39eba083f522993cd"
+    },
+    {
+      "bytes": 13476,
+      "path": "vendor/csgobot/yolov7/tools/compare_YOLOv7e6_vs_YOLOv5x6.ipynb",
+      "sha256": "417ecde9e612ef47cf1652466008615c63f4d926921f56f3667bc6c17a91b7c3"
+    },
+    {
+      "bytes": 13483,
+      "path": "vendor/csgobot/yolov7/tools/compare_YOLOv7e6_vs_YOLOv5x6_half.ipynb",
+      "sha256": "c807d89c58e10b46953a232d2280b34c0543cd23c59c5b93c9627199a4f13840"
+    },
+    {
+      "bytes": 6633,
+      "path": "vendor/csgobot/yolov7/tools/instance.ipynb",
+      "sha256": "df740f7927ecdaed34a06321c08959d7637b7aa0637df8baa61099894831cf31"
+    },
+    {
+      "bytes": 3231,
+      "path": "vendor/csgobot/yolov7/tools/keypoint.ipynb",
+      "sha256": "d5abedbe16268d3d6791fbe32a7717bbdcf05ddc98b74e6e743c38ced2267c54"
+    },
+    {
+      "bytes": 33458,
+      "path": "vendor/csgobot/yolov7/tools/reparameterization.ipynb",
+      "sha256": "f3dd4134595678995c7009e5447d619ffcc2561b77196f15e9bb3ec6c6e8889d"
+    },
+    {
+      "bytes": 4202,
+      "path": "vendor/csgobot/yolov7/tools/visualization.ipynb",
+      "sha256": "e99b4b41f96ce7c5de42303df266ddc6c22da52ed761c2e4337f85b822cf6cc4"
+    },
+    {
       "bytes": 38738,
       "path": "vendor/csgobot/yolov7/train.py",
       "sha256": "d6dc5cb6dc3720df56ea4e6865f9c3e60be536ee2024e6975fcfa844d844fb50"
@@ -7707,6 +8642,11 @@
       "sha256": "c2bb6506a0e8d966c387f1b4a85d22d58bac772a24d73cdee6cb56cec665d5bc"
     },
     {
+      "bytes": 52078401,
+      "path": "vendor/csgobot/yolov8/cs2_yolov8m_640_augmented_v4.pt",
+      "sha256": "3d64a62f6dc95b8c22883cdd4c97b4a9ffd330948dfb3b319f23c5caf29b2b6b"
+    },
+    {
       "bytes": 1670,
       "path": "vendor/csgobot/yolov8/datasets/.gitignore",
       "sha256": "87e465f8a7c195d2f22b7f83c246a756b92623c895102907dd11380384a67997"
@@ -7767,9 +8707,19 @@
       "sha256": "412b92e6bc0d0e881d82ca538fcbad5467dd900348461171c30585ca5766a2e3"
     },
     {
+      "bytes": 1148,
+      "path": "vendor/csgobot/yolov8/datasets/manifests/product_v1_bootstrap_manifest.json",
+      "sha256": "d618616b40c0e93e06fe4269f6e4c6569601b9bb84ff0fb90164557a17687661"
+    },
+    {
       "bytes": 1075,
       "path": "vendor/csgobot/yolov8/datasets/manifests/product_v1_bootstrap_summary.json",
       "sha256": "878f5029925db10982b60a304aa65b3c8f45be4110fe2be393b2877d901e6f56"
+    },
+    {
+      "bytes": 1204,
+      "path": "vendor/csgobot/yolov8/datasets/manifests/product_v2_ours_manifest.json",
+      "sha256": "4ce90ea0431ce7d61837fe6812356cc12f9279bb12765f7913c57ea242209a3d"
     },
     {
       "bytes": 7523,
@@ -7780,6 +8730,11 @@
       "bytes": 4074,
       "path": "vendor/csgobot/yolov8/datasets/prepare.py",
       "sha256": "fa777d0d6c31e8bea7a3ee4d2caca907afffc4fe399e73ad38a4019d5762e6e8"
+    },
+    {
+      "bytes": 328,
+      "path": "vendor/csgobot/yolov8/datasets/product_data.yaml",
+      "sha256": "e303ec98e7eb6dcd57cb4941202fd0fc96ff77f01f4b4f6ff24f304506270de5"
     },
     {
       "bytes": 211,
@@ -7805,6 +8760,11 @@
       "bytes": 1320,
       "path": "vendor/csgobot/yolov8/datasets/source_registry.yaml",
       "sha256": "f4449f7891280142839b6e9add70106fd1ba93d160edef367616ea5a9993a3ca"
+    },
+    {
+      "bytes": 268676,
+      "path": "vendor/csgobot/yolov8/datasets/sources/hard_negatives/manifest.json",
+      "sha256": "bd07bca270dacd18b0083c5fb6ba2aba0d1dffd06af81e75f0c3f12bddbaa285"
     },
     {
       "bytes": 0,
@@ -7834,6 +8794,36 @@
     {
       "bytes": 0,
       "path": "vendor/csgobot/yolov8/datasets/sources/hard_negatives/val/labels/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "vendor/csgobot/yolov8/datasets/sources/our_cs2_BAD_DO_NOT_USE/test/images/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "vendor/csgobot/yolov8/datasets/sources/our_cs2_BAD_DO_NOT_USE/test/labels/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "vendor/csgobot/yolov8/datasets/sources/our_cs2_BAD_DO_NOT_USE/train/images/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "vendor/csgobot/yolov8/datasets/sources/our_cs2_BAD_DO_NOT_USE/train/labels/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "vendor/csgobot/yolov8/datasets/sources/our_cs2_BAD_DO_NOT_USE/val/images/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "vendor/csgobot/yolov8/datasets/sources/our_cs2_BAD_DO_NOT_USE/val/labels/.gitkeep",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
@@ -7872,36 +8862,105 @@
       "sha256": "8b0614774836d6f5e0ddbe376f3b83277c658e6cc313f5871823601f574f9430"
     }
   ],
+  "inventory_counts": {
+    "duplicate": 127,
+    "excluded": 68230,
+    "redacted": 76,
+    "service": 68456,
+    "unchanged": 1696
+  },
+  "inventory_files": 138585,
+  "key_sha256": {
+    "core/wingman_fleet/console_diag.py": "0b08124993294ab50e1e4d4428007dc8cda5349af6794050a4b7d94c764c490b",
+    "core/wingman_fleet/models.py": "7d60d21d9fe6255e291022348befdef7dd89ffdd8719eacce8bd9e23b576e838",
+    "modules/fleet_agent/live.py": "2524bb6e00d85184ada4e22f3570ef20b4a4db2bde64d0543d2d72f7fdba1936",
+    "modules/fleet_agent/service.py": "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af",
+    "resources/ui_nav/wingman_fleet.yaml": "da61090e596d24f69c48b9e2ac900ac6d5b4d2cdce8331a2a2908ef911c4dfac"
+  },
   "pc_id": "PC01",
+  "previous_source_commit": "cb2963fb39ba43c596f8794780017062ecc1936f",
   "protocol_version": 4,
-  "provenance": "working directory",
   "sanitized_paths": [
+    "deploy/agent-releases-v2/stage1/pc01/manifest.json",
+    "deploy/agent-releases/stage1/pc01/manifest.json",
+    "deploy/agent-releases/stage2/pc01/manifest.json",
+    "deploy/search-stop-agents/pc01/install.py",
+    "deploy/search-stop-agents/pc01/manifest.json",
     "docs/DATASET_SORT_TRAIN_PC.md",
     "docs/FARM_PC_CHECKLIST.md",
     "docs/NAV_CACHE.md",
     "docs/NAV_MIRAGE_RELIABILITY.md",
     "docs/NAV_VERTIGO.md",
+    "docs/fleet/LIVE_INVITE_AGENT_TEST.md",
+    "docs/fleet/LIVE_INVITE_SENSOR_VALIDATION.md",
     "docs/fleet/LOBBY_OBSERVABILITY.md",
     "docs/fleet/SECURE_LAN_DEPLOYMENT.md",
+    "docs/fleet/phase-01/BASELINE.md",
+    "invite_reference/README_RU.txt",
+    "invite_reference/screenshots/01_friends_sidebar.png",
+    "invite_reference/screenshots/02_find_by_friend_code_empty.png",
+    "invite_reference/screenshots/03_player_found.png",
+    "invite_reference/screenshots/04_player_popup_invite.png",
+    "invite_reference/screenshots/05_invite_sent_confirmation.png",
+    "invite_reference/screenshots/06_invite_received_pc01.png",
+    "tests/fixtures/ai_pc/1280x720/main_menu_play.png",
+    "tests/fixtures/ai_pc/1280x720/main_menu_play_dm.png",
+    "tests/fixtures/ai_pc/1280x720/play_dm.png",
+    "tests/fixtures/armoryfarm/z3l9272eg3/wait_main_menu_launch_timeout.png",
     "tests/fixtures/console_diag/experiment_154026.txt",
     "tests/fixtures/console_diag/experiment_160803.txt",
+    "tests/fixtures/csgobot_map/dust2_ready.png",
+    "tests/fixtures/csgobot_map/dust2_tab.png",
+    "tests/fixtures/csgobot_map/inferno_tab.png",
+    "tests/fixtures/csgobot_map/mirage_ready.png",
+    "tests/fixtures/csgobot_map/mirage_tab.png",
     "tests/fixtures/lan_server/pc01_disconnect.txt",
     "tests/fixtures/lan_server/pc01_independent_status.txt",
     "tests/fixtures/lan_server/pc01_status.txt",
     "tests/fixtures/lan_server/pc02_status.txt",
+    "tests/fixtures/lobby_coords/play_page_deathmatch_real.png",
+    "tests/fixtures/lobby_coords/wingman_grid_inferno_only_real.png",
+    "tests/fixtures/lobby_coords/wingman_grid_real.png",
+    "tests/fixtures/lobby_coords/wingman_hover_ambiguous_real.png",
+    "tests/fixtures/lobby_coords/wingman_inferno_real.png",
+    "tests/fixtures/search_timer/before.jpg",
+    "tests/fixtures/search_timer/timer-00-02.jpg",
+    "tests/fixtures/search_timer/timer-00-05.jpg",
+    "tests/fixtures/wingman_fleet/match_ready_real.png",
     "tests/test_console_diag.py",
     "tests/test_console_diag_monitor.py",
     "tests/test_console_tail.py",
+    "tests/test_fleet_incoming_invite.py",
+    "tests/test_fleet_lobby_coords.py",
+    "tests/test_fleet_lobby_party.py",
     "tests/test_fleet_secure_lan_invite.py",
     "tests/test_fleet_tls_material.py",
     "tests/test_lan_session_fixtures.py",
     "tests/test_panel_computers.py",
     "tests/test_panel_overview.py",
-    "tests/test_session_compare.py"
+    "tests/test_session_compare.py",
+    "tests/test_wingman_fleet_observe.py",
+    "vendor/csgobot/yolov7/tools/YOLOv7-Dynamic-Batch-ONNXRUNTIME.ipynb",
+    "vendor/csgobot/yolov7/tools/YOLOv7-Dynamic-Batch-TENSORRT.ipynb",
+    "vendor/csgobot/yolov7/tools/YOLOv7CoreML.ipynb",
+    "vendor/csgobot/yolov7/tools/YOLOv7onnx.ipynb",
+    "vendor/csgobot/yolov7/tools/YOLOv7trt.ipynb",
+    "vendor/csgobot/yolov7/tools/compare_YOLOv7_vs_YOLOv5m6.ipynb",
+    "vendor/csgobot/yolov7/tools/compare_YOLOv7_vs_YOLOv5m6_half.ipynb",
+    "vendor/csgobot/yolov7/tools/compare_YOLOv7_vs_YOLOv5s6.ipynb",
+    "vendor/csgobot/yolov7/tools/compare_YOLOv7e6_vs_YOLOv5x6.ipynb",
+    "vendor/csgobot/yolov7/tools/compare_YOLOv7e6_vs_YOLOv5x6_half.ipynb",
+    "vendor/csgobot/yolov7/tools/instance.ipynb",
+    "vendor/csgobot/yolov7/tools/keypoint.ipynb",
+    "vendor/csgobot/yolov7/tools/reparameterization.ipynb",
+    "vendor/csgobot/yolov7/tools/visualization.ipynb",
+    "vendor/csgobot/yolov8/datasets/manifests/product_v1_bootstrap_manifest.json",
+    "vendor/csgobot/yolov8/datasets/manifests/product_v2_ours_manifest.json",
+    "vendor/csgobot/yolov8/datasets/product_data.yaml"
   ],
   "schema": 1,
   "scope": ".",
-  "snapshot_sha256": "364f0d9c8d3e471955353430aedf821cfb7d94a658843d2f21dedbfb5884fd80",
-  "source_commit": "cb2963fb39ba43c596f8794780017062ecc1936f",
+  "snapshot_sha256": "5be8e5cd180130b7615f4c0fcf605098d542b908c24867f570ac794f74fdefc4",
+  "source_layout": "working-directory",
   "status": "captured"
 }

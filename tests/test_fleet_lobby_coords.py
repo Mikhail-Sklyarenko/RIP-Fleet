@@ -493,9 +493,7 @@ def test_real_main_menu_frame_is_unselected_and_stops_without_map_clicks():
 
     from modules.ui_nav.menu_labels import classify_cs2_boot_frame, play_page
 
-    path = Path("data/artifacts/02b5685faae6/0001_wait_main_menu_1.png")
-    if not path.exists():
-        path = Path("data/artifacts/10a268b5aada/0001_wait_main_menu_1.png")
+    path = Path("tests/fixtures/lobby_coords/main_menu_unselected.png")
     if not path.exists():
         raise AssertionError("real 1280x720 main menu frame is not in this tree")
     frame = Image.open(path).convert("RGB")
@@ -540,7 +538,7 @@ def test_real_wingman_grid_reads_every_selected_map():
 
     path = Path("tests/fixtures/lobby_coords/wingman_grid_real.png")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    assert digest == "7fc3221fee60d18815d69aab54c85b28b435ee0ad11cf28b9108b0406100579c"
+    assert digest == "6e83d9bac7446a50190405dad26173603eb3f52b47d5ecaa2b4a461019c5fb2e"
     frame = Image.open(path).convert("RGB")
     assert frame.size == CLIENT_SIZE
     assert classify_cs2_boot_frame(frame) == CS2_MENU_READY
@@ -592,7 +590,7 @@ def test_real_wingman_grid_reads_only_inferno_selected():
 
     path = Path("tests/fixtures/lobby_coords/wingman_grid_inferno_only_real.png")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    assert digest == "516fb437513fb707f3facc308a8a548c9006e0024f6ebe3d0c5f9ae419631571"
+    assert digest == "88c19eb73c1f3337a10973f0b705076301db9d05a34da1d61b067ac5cba73ce7"
     frame = Image.open(path).convert("RGB")
     assert frame.size == CLIENT_SIZE
     for name, _x, _y in MAPS:
@@ -615,7 +613,7 @@ def test_real_deathmatch_page_is_open_and_selects_wingman_once():
 
     path = Path("tests/fixtures/lobby_coords/play_page_deathmatch_real.png")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    assert digest == "84e984cac65abcf42d7b32ede2114c0356e95a71d5a2d1190edbb531ea85f506"
+    assert digest == "1033ae0c4fd4e40a0599b040ddb2d463cdc5ef4bb45b4de36827f3029e436313"
     deathmatch = Image.open(path).convert("RGB")
     wingman = Image.open("tests/fixtures/lobby_coords/wingman_grid_real.png").convert("RGB")
     assert deathmatch.size == CLIENT_SIZE
@@ -967,7 +965,7 @@ def test_hover_frame_stays_ambiguous_and_selected_frame_continues():
 
     path = Path("tests/fixtures/lobby_coords/wingman_hover_ambiguous_real.png")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    assert digest == "99772bdf217ae074b8156b298e43e4b7ef487c7d7c0a046370cfb8a270ab5870"
+    assert digest == "624ab275dc8d81334c1ec6a54de754cbf6ca0be37e1c86f8d35f85a74e5efc21"
     hover = Image.open(path).convert("RGB")
     selected = Image.open("tests/fixtures/lobby_coords/wingman_inferno_real.png").convert("RGB")
     dark = Image.new("RGB", CLIENT_SIZE, (12, 14, 18))

@@ -1,0 +1,53 @@
+{
+  "computer": "PC02",
+  "stage": 1,
+  "app": "C:\\CS2_Agent_PC02\\app",
+  "marker": "PATCH_OK_PC02_ACCEPT",
+  "backup_prefix": "backup-pc02-accept-",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "modules/fleet_agent/service.py",
+      "mode": "splice",
+      "sources": [
+        "bec949c4f0d77fe71e6448a34e64f818b66f330f10808b802533a9ab672bee42"
+      ],
+      "require_contains": [
+        "class _LeaderSearchCancel"
+      ],
+      "already_contains": [
+        "def _search_bound",
+        "class _LeaderSearchCancel"
+      ],
+      "later_contains": [
+        "def _is_search_cancel",
+        "class _LeaderSearchCancel"
+      ],
+      "result_contains": [
+        "def _search_bound",
+        "class _LeaderSearchCancel"
+      ],
+      "result_absent": [
+        "def _is_search_cancel"
+      ],
+      "replacements": [
+        {
+          "old": "                                              \"received after its deadline\"))\n            return\n        leader_search = self._is_leader_search(cmd)\n        if (not leader_search and cmd.type not in ASSIGNMENT_COMMANDS and self.run_id and cmd.run_id\n                and cmd.run_id != self.run_id):\n",
+          "new": "                                              \"received after its deadline\"))\n            return\n        leader_search = self._search_bound(cmd)\n        if (not leader_search and cmd.type not in ASSIGNMENT_COMMANDS and self.run_id and cmd.run_id\n                and cmd.run_id != self.run_id):\n"
+        },
+        {
+          "old": "        return cmd.type is CommandType.START_SEARCH and cmd.params.get(\"leader_search\") is True\n\n    def _run(self, cmd: Command, epoch: int | None = None) -> None:\n",
+          "new": "        return cmd.type is CommandType.START_SEARCH and cmd.params.get(\"leader_search\") is True\n\n    def _search_bound(self, cmd: Command) -> bool:\n        \"\"\"Search click, or the accept issued for that same search. A stop latch does not block either.\"\"\"\n        if self._is_leader_search(cmd):\n            return True\n        return (cmd.type is CommandType.ACCEPT_MATCH and cmd.run_id == \"leader-search\"\n                and bool(cmd.params.get(\"operation_id\")))\n\n    def _run(self, cmd: Command, epoch: int | None = None) -> None:\n"
+        },
+        {
+          "old": "        leader_search = self._is_leader_search(cmd)\n        if cmd.type in ASSIGNMENT_COMMANDS and (self._stop.is_set() or self._fail_closed):\n            self._fail(cmd, Reason.OPERATOR_STOP.value, \"agent is stopped\")\n",
+          "new": "        leader_search = self._search_bound(cmd)\n        if cmd.type in ASSIGNMENT_COMMANDS and (self._stop.is_set() or self._fail_closed):\n            self._fail(cmd, Reason.OPERATOR_STOP.value, \"agent is stopped\")\n"
+        },
+        {
+          "old": "                        return\n                    cmd, cmd_epoch = self.queue.popleft()\n                    leader_search = self._is_leader_search(cmd)\n                    operation = str(cmd.params.get(\"operation_id\") or \"\")\n                    if cmd_epoch != self.epoch or self._stop.is_set():\n",
+          "new": "                        return\n                    cmd, cmd_epoch = self.queue.popleft()\n                    leader_search = self._search_bound(cmd)\n                    operation = str(cmd.params.get(\"operation_id\") or \"\")\n                    if cmd_epoch != self.epoch or self._stop.is_set():\n"
+        }
+      ]
+    }
+  ]
+}

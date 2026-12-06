@@ -1,0 +1,34 @@
+{
+  "computer": "PC02",
+  "stage": 1,
+  "release": "v2-accept",
+  "app": "C:\\CS2_Agent_PC02\\app",
+  "marker": "PATCH_OK_PC02_ACCEPT",
+  "backup_prefix": "backup-pc02-accept-",
+  "receipt": "stage1-receipt.json",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "modules/fleet_agent/service.py",
+      "source_sha256": "bec949c4f0d77fe71e6448a34e64f818b66f330f10808b802533a9ab672bee42",
+      "result_sha256": "627b60de7bb96027ccaa92ed7926ce5145914647b952f9ebd6beffb1efb0f1b6",
+      "payload": "payload/service.py"
+    },
+    {
+      "relative": "modules/fleet_agent/live.py",
+      "source_sha256": "0ece69547278aebd4a5852aef98d96e2dafec3fa7b7e0f64a959908e0c1cbb5a",
+      "result_sha256": "8659ac48c6889a3247bae4e9800e55fd77b91ada57d927e8d5d15fc80850d202",
+      "payload": "payload/live.py"
+    },
+    {
+      "relative": "core/wingman_fleet/models.py",
+      "source_sha256": "94327d91bcf9d46a027f5849f89bf9de2d5f4febc781afbe7ac19de08f38fd82",
+      "result_sha256": "2b0b5a0d93e3f74482f82af7d1016823abafa0a26d25e4ec6f35a02c73651d02",
+      "payload": "payload/models.py"
+    }
+  ],
+  "later": [
+    "4ef35b2557bab10d3f40dd7e1ed901b589f39ac3a855981fa457e76913dedd78",
+    "a971d6d6631e8ea46c091551df25f5f199bafe45c066d69cbeb1cbd638fedc12"
+  ]
+}

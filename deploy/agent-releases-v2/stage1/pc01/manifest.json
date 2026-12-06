@@ -1,0 +1,30 @@
+{
+  "computer": "PC01",
+  "stage": 1,
+  "release": "v2-accept",
+  "app": "C:\\Users\\Operator\\Downloads\\R.I.P.-Panel",
+  "marker": "PATCH_OK_PC01_ACCEPT",
+  "backup_prefix": "backup-pc01-accept-",
+  "receipt": "stage1-receipt.json",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "core/wingman_fleet/coordinator.py",
+      "source_sha256": "187461fc256cdffe5b65ce1d3b236121ae0876f1b0afc228e26b2888a80a9296",
+      "result_sha256": "4452bd0c3a5560b340813f23607b0c83fd26abc6a29a014549efc0f4e4ccc10e",
+      "payload": "payload/coordinator.py"
+    },
+    {
+      "relative": "modules/fleet_agent/live.py",
+      "source_sha256": "fc004c7a7e822a4c4f398e8739f65ec28968fd45fe41ef5297066d206cc1b028",
+      "result_sha256": "2524bb6e00d85184ada4e22f3570ef20b4a4db2bde64d0543d2d72f7fdba1936",
+      "payload": "payload/live.py"
+    },
+    {
+      "relative": "core/wingman_fleet/models.py",
+      "source_sha256": "6270f2e1b9ea42ace1cf326462d303e43f1904426b4feaa3085a0bde57a71dbe",
+      "result_sha256": "7d60d21d9fe6255e291022348befdef7dd89ffdd8719eacce8bd9e23b576e838",
+      "payload": "payload/models.py"
+    }
+  ]
+}

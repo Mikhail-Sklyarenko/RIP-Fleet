@@ -1,0 +1,37 @@
+{
+  "client_base": [
+    1280,
+    720
+  ],
+  "status": "reference points estimated from user screenshots; calibrate and test without live clicks first",
+  "clicks": {
+    "open_friends_sidebar": [
+      1260,
+      22
+    ],
+    "open_add_friend_search": [
+      1265,
+      22
+    ],
+    "friend_code_field_before_search": [
+      566,
+      350
+    ],
+    "found_player_row_fixed_anchor": [
+      535,
+      366
+    ],
+    "popup_invite_icon_if_anchor_535_366": [
+      609,
+      486
+    ],
+    "incoming_invite_accept_if_same_layout": [
+      1258,
+      83
+    ]
+  },
+  "critical": "popup position depends on the player-row click position; verify popup position after exact fixed anchor; never blind-click invite if popup changed",
+  "warning": "reference 06 is 1281x721 screenshot, not guaranteed actual client; require GetClientRect(1280,720) before interacting",
+  "not_confirmed": "incoming invitation is visible; accepted and 2/2 membership not evidenced",
+  "forbidden": "no add-friend, no click START/GO, no matchmaking, no login/Steam Guard changes"
+}

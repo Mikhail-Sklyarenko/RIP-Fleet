@@ -371,7 +371,7 @@ def test_real_menu_search_and_match_ready_frames():
     search = _client_frame(root / "search_timer" / "timer-00-05.jpg")
     match = _client_frame(FIXTURE_DIR / "match_ready_real.png")
     digest = hashlib.sha256((FIXTURE_DIR / "match_ready_real.png").read_bytes()).hexdigest()
-    assert digest == "677fce8ec17be10b9d2f3126987700003d5c505c759231e1e7c95fd158f0adee"
+    assert digest == "3cb9daee6bdccb4e179e07555c22a9ed37bdedf8762851eb1156407dddc84f09"
 
     menu_event = _settled(menu)
     assert menu_event.state is Screen.PLAY_MENU

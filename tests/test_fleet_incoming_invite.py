@@ -58,7 +58,7 @@ def test_absence_frames_are_not_an_incoming_invite():
         SHOTS / "05_invite_sent_confirmation.png",
         SHOTS / "01_friends_sidebar.png",
         SHOTS / "03_player_found.png",
-        ROOT / "data" / "logs" / "fleet" / "lobby_create" / "20261102T111602Z_WINGMAN_MAP_READY.png",
+        ROOT / "tests" / "fixtures" / "lobby_coords" / "wingman_map_ready.png",
         PARTY,
         GONE,
     ]

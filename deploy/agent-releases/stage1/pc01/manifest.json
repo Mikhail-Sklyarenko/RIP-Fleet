@@ -1,0 +1,71 @@
+{
+  "computer": "PC01",
+  "stage": 1,
+  "app": "C:\\Users\\Operator\\Downloads\\R.I.P.-Panel",
+  "marker": "PATCH_OK_PC01_ACCEPT",
+  "backup_prefix": "backup-pc01-accept-",
+  "not_installed": true,
+  "files": [
+    {
+      "relative": "core/wingman_fleet/coordinator.py",
+      "mode": "copy",
+      "later": [
+        "187461fc256cdffe5b65ce1d3b236121ae0876f1b0afc228e26b2888a80a9296",
+        "ef34eb9c643d494bbcdb7a0df63b2a61105b4fc4421790b70aaab6af31591e19",
+        "6bf1a6a33066830803ebf9c9f3b2a20de6a73ea8dead7e0cc437d5cb0b0497d5"
+      ],
+      "variants": [
+        {
+          "name": "coordinator-accept",
+          "payload": "payload/coordinator.py",
+          "source_sha256": "cd9521ade851d35c402aa79afe1ef56fbe891e3a986998c75cb6b1e4329bb27e",
+          "result_sha256": "4e1247986f4f66bc0b88e9a3885644a635238afee2d03266313883a1c03aec1e",
+          "must_contain": [
+            "def _queue_search_accept",
+            "compare_diag"
+          ],
+          "must_not_contain": [
+            "def _queue_search_cancel"
+          ]
+        }
+      ]
+    },
+    {
+      "relative": "modules/fleet_agent/service.py",
+      "mode": "copy",
+      "variants": [
+        {
+          "name": "service-ungated",
+          "payload": "payload/service-ungated.py",
+          "source_sha256": "fcc39d4f2e6bb253a1cafd629ee037162ef5cdbd6d147b4a09caa9ba2dcefb98",
+          "result_sha256": "edd605cf47c9443b251bee466cc47d5fd85a34af8e5c5636ef0dc822801a140c",
+          "must_contain": [
+            "def _search_bound",
+            "class _LeaderSearchCancel"
+          ],
+          "must_not_contain": [
+            "def _is_search_cancel"
+          ]
+        },
+        {
+          "name": "service-ticket",
+          "payload": "payload/service-ticket.py",
+          "source_sha256": "7a58c1e7e9ffda397d919d183fb9940620c9c4398d0b9fe0553aae5a6a5ed681",
+          "result_sha256": "55b10abb4e62e330b3042c27f5e2d4135c4a57f62b865c955556e6dd943b5709",
+          "must_contain": [
+            "def _search_bound",
+            "class _LeaderSearchCancel",
+            "current.main_menu_at"
+          ],
+          "must_not_contain": [
+            "def _is_search_cancel"
+          ]
+        }
+      ],
+      "later": [
+        "f9f309d4aa6268c3793a7393ee6eefc6505bc8859fc46e48b018a35c8ae644af",
+        "176db7b3d5cfad0fa32a96fb8afb38ef762384b42d0b81c467bc714138a757cc"
+      ]
+    }
+  ]
+}
